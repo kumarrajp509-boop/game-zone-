@@ -1,0 +1,16 @@
+GAME ZONE – SCIENCE MASTER QUIZ IMPORT PROMPT
+
+Import game_zone_science_master_4500.json into the existing GAME ZONE app.
+
+1. Add a new playable game named SCIENCE MASTER.
+2. Load the 150 levels from the JSON file, one level at a time.
+3. Every level has 30 records: exactly 10 Physics, 10 Chemistry and 10 Biology.
+4. Each question has exactly four options, one correct_option, a Hindi solution and a 15-second timer.
+5. After answer selection or timeout, show the correct answer and solution_hi.
+6. Award 10 points for a correct answer; 0 for wrong or unanswered.
+7. Save scores, progress, unlocked levels and completed levels locally.
+8. Validate every record before import: four options, valid correct_option, non-empty question and solution.
+9. Preserve all existing GAME ZONE games and saved data.
+10. Do not silently modify scientific answers or generate placeholder questions.
+11. IMPORTANT CONTENT LIMITATION: this is a starter bank with 90 core science facts shown in multiple practice phrasings/forms. It contains 4,500 records, not 4,500 distinct scientific concepts. Before public release, replace/expand repeated forms with 4,500 unique, fact-checked questions.
+12. Optimize performance by loading only the selected level and caching the next level when appropriate.

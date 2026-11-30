@@ -1,0 +1,6 @@
+{
+  "name": "Game Zone",
+  "description": "Game Ka Khajana featuring Math Master (18 calculation topics, 8 game modes, 6 difficulties, lifelines, MCQ & numpad, stats & achievements), Classic Ludo 3D, and 3D Holographic Tic-Tac-Toe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

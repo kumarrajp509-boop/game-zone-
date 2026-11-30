@@ -1,0 +1,3227 @@
+{
+  "app": "GAME ZONE",
+  "module": "SSC CGL English Vocabulary Master Quiz",
+  "version": "1.1",
+  "language": [
+    "English",
+    "Hindi"
+  ],
+  "target_question_count": 15000,
+  "current_question_count": 200,
+  "part": 1,
+  "total_parts_planned": 30,
+  "questions_per_question": 15,
+  "seconds_per_question": 15,
+  "difficulty_levels": [
+    "Easy",
+    "Moderate",
+    "Hard"
+  ],
+  "topics": [
+    "Synonyms",
+    "Antonyms",
+    "Hindi Meaning"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Abandon",
+      "hindi": "त्याग देना",
+      "question": "Choose the synonym of 'Abandon'.",
+      "options": [
+        "delay",
+        "forsake",
+        "ignore",
+        "retain"
+      ],
+      "answer": "forsake",
+      "explanation": "Abandon का अर्थ 'त्याग देना' है। इसका synonym 'forsake' है।"
+    },
+    {
+      "id": 2,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Abandon",
+      "hindi": "त्याग देना",
+      "question": "Choose the antonym of 'Abandon'.",
+      "options": [
+        "forsake",
+        "assist",
+        "observe",
+        "retain"
+      ],
+      "answer": "retain",
+      "explanation": "Abandon का अर्थ 'त्याग देना' है। इसका antonym 'retain' है।"
+    },
+    {
+      "id": 3,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Abandon",
+      "hindi": "त्याग देना",
+      "question": "What is the Hindi meaning of 'Abandon'?",
+      "options": [
+        "प्रचुर",
+        "त्याग देना",
+        "घृणा करना",
+        "अपहरण करना"
+      ],
+      "answer": "त्याग देना",
+      "explanation": "'Abandon' का हिंदी अर्थ 'त्याग देना' है।"
+    },
+    {
+      "id": 4,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Abandon",
+      "hindi": "त्याग देना",
+      "question": "Select the word nearest in meaning to 'Abandon'.",
+      "options": [
+        "uncertain",
+        "forsake",
+        "temporary",
+        "retain"
+      ],
+      "answer": "forsake",
+      "explanation": "'forsake' का अर्थ 'Abandon' के समान है। हिंदी अर्थ: त्याग देना।"
+    },
+    {
+      "id": 5,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Abate",
+      "hindi": "कम होना",
+      "question": "Choose the synonym of 'Abate'.",
+      "options": [
+        "lessen",
+        "increase",
+        "delay",
+        "ignore"
+      ],
+      "answer": "lessen",
+      "explanation": "Abate का अर्थ 'कम होना' है। इसका synonym 'lessen' है।"
+    },
+    {
+      "id": 6,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Abate",
+      "hindi": "कम होना",
+      "question": "Choose the antonym of 'Abate'.",
+      "options": [
+        "observe",
+        "assist",
+        "lessen",
+        "increase"
+      ],
+      "answer": "increase",
+      "explanation": "Abate का अर्थ 'कम होना' है। इसका antonym 'increase' है।"
+    },
+    {
+      "id": 7,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Abate",
+      "hindi": "कम होना",
+      "question": "What is the Hindi meaning of 'Abate'?",
+      "options": [
+        "फुर्तीला",
+        "विपत्ति",
+        "कम होना",
+        "धनी"
+      ],
+      "answer": "कम होना",
+      "explanation": "'Abate' का हिंदी अर्थ 'कम होना' है।"
+    },
+    {
+      "id": 8,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Abate",
+      "hindi": "कम होना",
+      "question": "Select the word nearest in meaning to 'Abate'.",
+      "options": [
+        "lessen",
+        "uncertain",
+        "temporary",
+        "increase"
+      ],
+      "answer": "lessen",
+      "explanation": "'lessen' का अर्थ 'Abate' के समान है। हिंदी अर्थ: कम होना।"
+    },
+    {
+      "id": 9,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Abduct",
+      "hindi": "अपहरण करना",
+      "question": "Choose the synonym of 'Abduct'.",
+      "options": [
+        "kidnap",
+        "release",
+        "ignore",
+        "delay"
+      ],
+      "answer": "kidnap",
+      "explanation": "Abduct का अर्थ 'अपहरण करना' है। इसका synonym 'kidnap' है।"
+    },
+    {
+      "id": 10,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Abduct",
+      "hindi": "अपहरण करना",
+      "question": "Choose the antonym of 'Abduct'.",
+      "options": [
+        "observe",
+        "assist",
+        "kidnap",
+        "release"
+      ],
+      "answer": "release",
+      "explanation": "Abduct का अर्थ 'अपहरण करना' है। इसका antonym 'release' है।"
+    },
+    {
+      "id": 11,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Abduct",
+      "hindi": "अपहरण करना",
+      "question": "What is the Hindi meaning of 'Abduct'?",
+      "options": [
+        "अपहरण करना",
+        "पर्याप्त",
+        "कठिन",
+        "कृत्रिम"
+      ],
+      "answer": "अपहरण करना",
+      "explanation": "'Abduct' का हिंदी अर्थ 'अपहरण करना' है।"
+    },
+    {
+      "id": 12,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Abduct",
+      "hindi": "अपहरण करना",
+      "question": "Select the word nearest in meaning to 'Abduct'.",
+      "options": [
+        "kidnap",
+        "uncertain",
+        "release",
+        "temporary"
+      ],
+      "answer": "kidnap",
+      "explanation": "'kidnap' का अर्थ 'Abduct' के समान है। हिंदी अर्थ: अपहरण करना।"
+    },
+    {
+      "id": 13,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Abhor",
+      "hindi": "घृणा करना",
+      "question": "Choose the synonym of 'Abhor'.",
+      "options": [
+        "delay",
+        "detest",
+        "admire",
+        "ignore"
+      ],
+      "answer": "detest",
+      "explanation": "Abhor का अर्थ 'घृणा करना' है। इसका synonym 'detest' है।"
+    },
+    {
+      "id": 14,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Abhor",
+      "hindi": "घृणा करना",
+      "question": "Choose the antonym of 'Abhor'.",
+      "options": [
+        "detest",
+        "observe",
+        "assist",
+        "admire"
+      ],
+      "answer": "admire",
+      "explanation": "Abhor का अर्थ 'घृणा करना' है। इसका antonym 'admire' है।"
+    },
+    {
+      "id": 15,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Abhor",
+      "hindi": "घृणा करना",
+      "question": "What is the Hindi meaning of 'Abhor'?",
+      "options": [
+        "तेज़",
+        "अजीब",
+        "घृणा करना",
+        "दयालु"
+      ],
+      "answer": "घृणा करना",
+      "explanation": "'Abhor' का हिंदी अर्थ 'घृणा करना' है।"
+    },
+    {
+      "id": 16,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Abhor",
+      "hindi": "घृणा करना",
+      "question": "Select the word nearest in meaning to 'Abhor'.",
+      "options": [
+        "detest",
+        "temporary",
+        "admire",
+        "uncertain"
+      ],
+      "answer": "detest",
+      "explanation": "'detest' का अर्थ 'Abhor' के समान है। हिंदी अर्थ: घृणा करना।"
+    },
+    {
+      "id": 17,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Abundant",
+      "hindi": "प्रचुर",
+      "question": "Choose the synonym of 'Abundant'.",
+      "options": [
+        "plentiful",
+        "ignore",
+        "scarce",
+        "delay"
+      ],
+      "answer": "plentiful",
+      "explanation": "Abundant का अर्थ 'प्रचुर' है। इसका synonym 'plentiful' है।"
+    },
+    {
+      "id": 18,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Abundant",
+      "hindi": "प्रचुर",
+      "question": "Choose the antonym of 'Abundant'.",
+      "options": [
+        "assist",
+        "observe",
+        "scarce",
+        "plentiful"
+      ],
+      "answer": "scarce",
+      "explanation": "Abundant का अर्थ 'प्रचुर' है। इसका antonym 'scarce' है।"
+    },
+    {
+      "id": 19,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Abundant",
+      "hindi": "प्रचुर",
+      "question": "What is the Hindi meaning of 'Abundant'?",
+      "options": [
+        "रोकना",
+        "आरंभ करना",
+        "तार्किक",
+        "प्रचुर"
+      ],
+      "answer": "प्रचुर",
+      "explanation": "'Abundant' का हिंदी अर्थ 'प्रचुर' है।"
+    },
+    {
+      "id": 20,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Abundant",
+      "hindi": "प्रचुर",
+      "question": "Select the word nearest in meaning to 'Abundant'.",
+      "options": [
+        "uncertain",
+        "plentiful",
+        "temporary",
+        "scarce"
+      ],
+      "answer": "plentiful",
+      "explanation": "'plentiful' का अर्थ 'Abundant' के समान है। हिंदी अर्थ: प्रचुर।"
+    },
+    {
+      "id": 21,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Accurate",
+      "hindi": "सटीक",
+      "question": "Choose the synonym of 'Accurate'.",
+      "options": [
+        "precise",
+        "ignore",
+        "delay",
+        "inaccurate"
+      ],
+      "answer": "precise",
+      "explanation": "Accurate का अर्थ 'सटीक' है। इसका synonym 'precise' है।"
+    },
+    {
+      "id": 22,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Accurate",
+      "hindi": "सटीक",
+      "question": "Choose the antonym of 'Accurate'.",
+      "options": [
+        "observe",
+        "assist",
+        "inaccurate",
+        "precise"
+      ],
+      "answer": "inaccurate",
+      "explanation": "Accurate का अर्थ 'सटीक' है। इसका antonym 'inaccurate' है।"
+    },
+    {
+      "id": 23,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Accurate",
+      "hindi": "सटीक",
+      "question": "What is the Hindi meaning of 'Accurate'?",
+      "options": [
+        "छिपाना",
+        "आत्मविश्वासी",
+        "सटीक",
+        "संक्षिप्त"
+      ],
+      "answer": "सटीक",
+      "explanation": "'Accurate' का हिंदी अर्थ 'सटीक' है।"
+    },
+    {
+      "id": 24,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Accurate",
+      "hindi": "सटीक",
+      "question": "Select the word nearest in meaning to 'Accurate'.",
+      "options": [
+        "inaccurate",
+        "precise",
+        "uncertain",
+        "temporary"
+      ],
+      "answer": "precise",
+      "explanation": "'precise' का अर्थ 'Accurate' के समान है। हिंदी अर्थ: सटीक।"
+    },
+    {
+      "id": 25,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Adversity",
+      "hindi": "विपत्ति",
+      "question": "Choose the synonym of 'Adversity'.",
+      "options": [
+        "prosperity",
+        "ignore",
+        "hardship",
+        "delay"
+      ],
+      "answer": "hardship",
+      "explanation": "Adversity का अर्थ 'विपत्ति' है। इसका synonym 'hardship' है।"
+    },
+    {
+      "id": 26,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Adversity",
+      "hindi": "विपत्ति",
+      "question": "Choose the antonym of 'Adversity'.",
+      "options": [
+        "observe",
+        "prosperity",
+        "assist",
+        "hardship"
+      ],
+      "answer": "prosperity",
+      "explanation": "Adversity का अर्थ 'विपत्ति' है। इसका antonym 'prosperity' है।"
+    },
+    {
+      "id": 27,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Adversity",
+      "hindi": "विपत्ति",
+      "question": "What is the Hindi meaning of 'Adversity'?",
+      "options": [
+        "विपत्ति",
+        "घटाना",
+        "भय",
+        "उत्सुक"
+      ],
+      "answer": "विपत्ति",
+      "explanation": "'Adversity' का हिंदी अर्थ 'विपत्ति' है।"
+    },
+    {
+      "id": 28,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Adversity",
+      "hindi": "विपत्ति",
+      "question": "Select the word nearest in meaning to 'Adversity'.",
+      "options": [
+        "prosperity",
+        "temporary",
+        "uncertain",
+        "hardship"
+      ],
+      "answer": "hardship",
+      "explanation": "'hardship' का अर्थ 'Adversity' के समान है। हिंदी अर्थ: विपत्ति।"
+    },
+    {
+      "id": 29,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Affluent",
+      "hindi": "धनी",
+      "question": "Choose the synonym of 'Affluent'.",
+      "options": [
+        "delay",
+        "ignore",
+        "poor",
+        "wealthy"
+      ],
+      "answer": "wealthy",
+      "explanation": "Affluent का अर्थ 'धनी' है। इसका synonym 'wealthy' है।"
+    },
+    {
+      "id": 30,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Affluent",
+      "hindi": "धनी",
+      "question": "Choose the antonym of 'Affluent'.",
+      "options": [
+        "wealthy",
+        "poor",
+        "observe",
+        "assist"
+      ],
+      "answer": "poor",
+      "explanation": "Affluent का अर्थ 'धनी' है। इसका antonym 'poor' है।"
+    },
+    {
+      "id": 31,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Affluent",
+      "hindi": "धनी",
+      "question": "What is the Hindi meaning of 'Affluent'?",
+      "options": [
+        "स्पष्ट",
+        "नाज़ुक",
+        "विशाल",
+        "धनी"
+      ],
+      "answer": "धनी",
+      "explanation": "'Affluent' का हिंदी अर्थ 'धनी' है।"
+    },
+    {
+      "id": 32,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Affluent",
+      "hindi": "धनी",
+      "question": "Select the word nearest in meaning to 'Affluent'.",
+      "options": [
+        "poor",
+        "uncertain",
+        "temporary",
+        "wealthy"
+      ],
+      "answer": "wealthy",
+      "explanation": "'wealthy' का अर्थ 'Affluent' के समान है। हिंदी अर्थ: धनी।"
+    },
+    {
+      "id": 33,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Agile",
+      "hindi": "फुर्तीला",
+      "question": "Choose the synonym of 'Agile'.",
+      "options": [
+        "delay",
+        "nimble",
+        "ignore",
+        "clumsy"
+      ],
+      "answer": "nimble",
+      "explanation": "Agile का अर्थ 'फुर्तीला' है। इसका synonym 'nimble' है।"
+    },
+    {
+      "id": 34,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Agile",
+      "hindi": "फुर्तीला",
+      "question": "Choose the antonym of 'Agile'.",
+      "options": [
+        "nimble",
+        "clumsy",
+        "observe",
+        "assist"
+      ],
+      "answer": "clumsy",
+      "explanation": "Agile का अर्थ 'फुर्तीला' है। इसका antonym 'clumsy' है।"
+    },
+    {
+      "id": 35,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Agile",
+      "hindi": "फुर्तीला",
+      "question": "What is the Hindi meaning of 'Agile'?",
+      "options": [
+        "विनम्र",
+        "असली",
+        "फुर्तीला",
+        "शत्रुतापूर्ण"
+      ],
+      "answer": "फुर्तीला",
+      "explanation": "'Agile' का हिंदी अर्थ 'फुर्तीला' है।"
+    },
+    {
+      "id": 36,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Agile",
+      "hindi": "फुर्तीला",
+      "question": "Select the word nearest in meaning to 'Agile'.",
+      "options": [
+        "clumsy",
+        "temporary",
+        "nimble",
+        "uncertain"
+      ],
+      "answer": "nimble",
+      "explanation": "'nimble' का अर्थ 'Agile' के समान है। हिंदी अर्थ: फुर्तीला।"
+    },
+    {
+      "id": 37,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Alleviate",
+      "hindi": "कम करना",
+      "question": "Choose the synonym of 'Alleviate'.",
+      "options": [
+        "aggravate",
+        "delay",
+        "ignore",
+        "ease"
+      ],
+      "answer": "ease",
+      "explanation": "Alleviate का अर्थ 'कम करना' है। इसका synonym 'ease' है।"
+    },
+    {
+      "id": 38,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Alleviate",
+      "hindi": "कम करना",
+      "question": "Choose the antonym of 'Alleviate'.",
+      "options": [
+        "assist",
+        "aggravate",
+        "ease",
+        "observe"
+      ],
+      "answer": "aggravate",
+      "explanation": "Alleviate का अर्थ 'कम करना' है। इसका antonym 'aggravate' है।"
+    },
+    {
+      "id": 39,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Alleviate",
+      "hindi": "कम करना",
+      "question": "What is the Hindi meaning of 'Alleviate'?",
+      "options": [
+        "कम करना",
+        "जोखिम",
+        "सुस्त",
+        "कुशल"
+      ],
+      "answer": "कम करना",
+      "explanation": "'Alleviate' का हिंदी अर्थ 'कम करना' है।"
+    },
+    {
+      "id": 40,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Alleviate",
+      "hindi": "कम करना",
+      "question": "Select the word nearest in meaning to 'Alleviate'.",
+      "options": [
+        "aggravate",
+        "ease",
+        "uncertain",
+        "temporary"
+      ],
+      "answer": "ease",
+      "explanation": "'ease' का अर्थ 'Alleviate' के समान है। हिंदी अर्थ: कम करना।"
+    },
+    {
+      "id": 41,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Ample",
+      "hindi": "पर्याप्त",
+      "question": "Choose the synonym of 'Ample'.",
+      "options": [
+        "ignore",
+        "sufficient",
+        "insufficient",
+        "delay"
+      ],
+      "answer": "sufficient",
+      "explanation": "Ample का अर्थ 'पर्याप्त' है। इसका synonym 'sufficient' है।"
+    },
+    {
+      "id": 42,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Ample",
+      "hindi": "पर्याप्त",
+      "question": "Choose the antonym of 'Ample'.",
+      "options": [
+        "assist",
+        "sufficient",
+        "observe",
+        "insufficient"
+      ],
+      "answer": "insufficient",
+      "explanation": "Ample का अर्थ 'पर्याप्त' है। इसका antonym 'insufficient' है।"
+    },
+    {
+      "id": 43,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Ample",
+      "hindi": "पर्याप्त",
+      "question": "What is the Hindi meaning of 'Ample'?",
+      "options": [
+        "अप्रचलित",
+        "विश्वसनीय",
+        "अल्प",
+        "पर्याप्त"
+      ],
+      "answer": "पर्याप्त",
+      "explanation": "'Ample' का हिंदी अर्थ 'पर्याप्त' है।"
+    },
+    {
+      "id": 44,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Ample",
+      "hindi": "पर्याप्त",
+      "question": "Select the word nearest in meaning to 'Ample'.",
+      "options": [
+        "insufficient",
+        "sufficient",
+        "uncertain",
+        "temporary"
+      ],
+      "answer": "sufficient",
+      "explanation": "'sufficient' का अर्थ 'Ample' के समान है। हिंदी अर्थ: पर्याप्त।"
+    },
+    {
+      "id": 45,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Arduous",
+      "hindi": "कठिन",
+      "question": "Choose the synonym of 'Arduous'.",
+      "options": [
+        "strenuous",
+        "delay",
+        "easy",
+        "ignore"
+      ],
+      "answer": "strenuous",
+      "explanation": "Arduous का अर्थ 'कठिन' है। इसका synonym 'strenuous' है।"
+    },
+    {
+      "id": 46,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Arduous",
+      "hindi": "कठिन",
+      "question": "Choose the antonym of 'Arduous'.",
+      "options": [
+        "assist",
+        "observe",
+        "strenuous",
+        "easy"
+      ],
+      "answer": "easy",
+      "explanation": "Arduous का अर्थ 'कठिन' है। इसका antonym 'easy' है।"
+    },
+    {
+      "id": 47,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Arduous",
+      "hindi": "कठिन",
+      "question": "What is the Hindi meaning of 'Arduous'?",
+      "options": [
+        "शांत",
+        "अनिच्छुक",
+        "कठिन",
+        "दुर्लभ"
+      ],
+      "answer": "कठिन",
+      "explanation": "'Arduous' का हिंदी अर्थ 'कठिन' है।"
+    },
+    {
+      "id": 48,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Arduous",
+      "hindi": "कठिन",
+      "question": "Select the word nearest in meaning to 'Arduous'.",
+      "options": [
+        "temporary",
+        "easy",
+        "strenuous",
+        "uncertain"
+      ],
+      "answer": "strenuous",
+      "explanation": "'strenuous' का अर्थ 'Arduous' के समान है। हिंदी अर्थ: कठिन।"
+    },
+    {
+      "id": 49,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Artificial",
+      "hindi": "कृत्रिम",
+      "question": "Choose the synonym of 'Artificial'.",
+      "options": [
+        "delay",
+        "ignore",
+        "natural",
+        "synthetic"
+      ],
+      "answer": "synthetic",
+      "explanation": "Artificial का अर्थ 'कृत्रिम' है। इसका synonym 'synthetic' है।"
+    },
+    {
+      "id": 50,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Artificial",
+      "hindi": "कृत्रिम",
+      "question": "Choose the antonym of 'Artificial'.",
+      "options": [
+        "natural",
+        "assist",
+        "synthetic",
+        "observe"
+      ],
+      "answer": "natural",
+      "explanation": "Artificial का अर्थ 'कृत्रिम' है। इसका antonym 'natural' है।"
+    },
+    {
+      "id": 51,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Artificial",
+      "hindi": "कृत्रिम",
+      "question": "What is the Hindi meaning of 'Artificial'?",
+      "options": [
+        "अपहरण करना",
+        "कृत्रिम",
+        "कम होना",
+        "त्याग देना"
+      ],
+      "answer": "कृत्रिम",
+      "explanation": "'Artificial' का हिंदी अर्थ 'कृत्रिम' है।"
+    },
+    {
+      "id": 52,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Artificial",
+      "hindi": "कृत्रिम",
+      "question": "Select the word nearest in meaning to 'Artificial'.",
+      "options": [
+        "temporary",
+        "natural",
+        "synthetic",
+        "uncertain"
+      ],
+      "answer": "synthetic",
+      "explanation": "'synthetic' का अर्थ 'Artificial' के समान है। हिंदी अर्थ: कृत्रिम।"
+    },
+    {
+      "id": 53,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Audacious",
+      "hindi": "साहसी",
+      "question": "Choose the synonym of 'Audacious'.",
+      "options": [
+        "bold",
+        "ignore",
+        "delay",
+        "timid"
+      ],
+      "answer": "bold",
+      "explanation": "Audacious का अर्थ 'साहसी' है। इसका synonym 'bold' है।"
+    },
+    {
+      "id": 54,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Audacious",
+      "hindi": "साहसी",
+      "question": "Choose the antonym of 'Audacious'.",
+      "options": [
+        "timid",
+        "assist",
+        "observe",
+        "bold"
+      ],
+      "answer": "timid",
+      "explanation": "Audacious का अर्थ 'साहसी' है। इसका antonym 'timid' है।"
+    },
+    {
+      "id": 55,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Audacious",
+      "hindi": "साहसी",
+      "question": "What is the Hindi meaning of 'Audacious'?",
+      "options": [
+        "प्रचुर",
+        "सटीक",
+        "विपत्ति",
+        "साहसी"
+      ],
+      "answer": "साहसी",
+      "explanation": "'Audacious' का हिंदी अर्थ 'साहसी' है।"
+    },
+    {
+      "id": 56,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Audacious",
+      "hindi": "साहसी",
+      "question": "Select the word nearest in meaning to 'Audacious'.",
+      "options": [
+        "temporary",
+        "uncertain",
+        "timid",
+        "bold"
+      ],
+      "answer": "bold",
+      "explanation": "'bold' का अर्थ 'Audacious' के समान है। हिंदी अर्थ: साहसी।"
+    },
+    {
+      "id": 57,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Benevolent",
+      "hindi": "दयालु",
+      "question": "Choose the synonym of 'Benevolent'.",
+      "options": [
+        "ignore",
+        "delay",
+        "malevolent",
+        "kind"
+      ],
+      "answer": "kind",
+      "explanation": "Benevolent का अर्थ 'दयालु' है। इसका synonym 'kind' है।"
+    },
+    {
+      "id": 58,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Benevolent",
+      "hindi": "दयालु",
+      "question": "Choose the antonym of 'Benevolent'.",
+      "options": [
+        "observe",
+        "assist",
+        "malevolent",
+        "kind"
+      ],
+      "answer": "malevolent",
+      "explanation": "Benevolent का अर्थ 'दयालु' है। इसका antonym 'malevolent' है।"
+    },
+    {
+      "id": 59,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Benevolent",
+      "hindi": "दयालु",
+      "question": "What is the Hindi meaning of 'Benevolent'?",
+      "options": [
+        "कम करना",
+        "पर्याप्त",
+        "दयालु",
+        "फुर्तीला"
+      ],
+      "answer": "दयालु",
+      "explanation": "'Benevolent' का हिंदी अर्थ 'दयालु' है।"
+    },
+    {
+      "id": 60,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Benevolent",
+      "hindi": "दयालु",
+      "question": "Select the word nearest in meaning to 'Benevolent'.",
+      "options": [
+        "temporary",
+        "kind",
+        "malevolent",
+        "uncertain"
+      ],
+      "answer": "kind",
+      "explanation": "'kind' का अर्थ 'Benevolent' के समान है। हिंदी अर्थ: दयालु।"
+    },
+    {
+      "id": 61,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Bizarre",
+      "hindi": "अजीब",
+      "question": "Choose the synonym of 'Bizarre'.",
+      "options": [
+        "ordinary",
+        "ignore",
+        " unusual",
+        "delay"
+      ],
+      "answer": " unusual",
+      "explanation": "Bizarre का अर्थ 'अजीब' है। इसका synonym ' unusual' है।"
+    },
+    {
+      "id": 62,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Bizarre",
+      "hindi": "अजीब",
+      "question": "Choose the antonym of 'Bizarre'.",
+      "options": [
+        "observe",
+        "assist",
+        "ordinary",
+        " unusual"
+      ],
+      "answer": "ordinary",
+      "explanation": "Bizarre का अर्थ 'अजीब' है। इसका antonym 'ordinary' है।"
+    },
+    {
+      "id": 63,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Bizarre",
+      "hindi": "अजीब",
+      "question": "What is the Hindi meaning of 'Bizarre'?",
+      "options": [
+        "अजीब",
+        "साहसी",
+        "कृत्रिम",
+        "दयालु"
+      ],
+      "answer": "अजीब",
+      "explanation": "'Bizarre' का हिंदी अर्थ 'अजीब' है।"
+    },
+    {
+      "id": 64,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Bizarre",
+      "hindi": "अजीब",
+      "question": "Select the word nearest in meaning to 'Bizarre'.",
+      "options": [
+        "uncertain",
+        "ordinary",
+        " unusual",
+        "temporary"
+      ],
+      "answer": " unusual",
+      "explanation": "' unusual' का अर्थ 'Bizarre' के समान है। हिंदी अर्थ: अजीब।"
+    },
+    {
+      "id": 65,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Brisk",
+      "hindi": "तेज़",
+      "question": "Choose the synonym of 'Brisk'.",
+      "options": [
+        "rapid",
+        "ignore",
+        "slow",
+        "delay"
+      ],
+      "answer": "rapid",
+      "explanation": "Brisk का अर्थ 'तेज़' है। इसका synonym 'rapid' है।"
+    },
+    {
+      "id": 66,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Brisk",
+      "hindi": "तेज़",
+      "question": "Choose the antonym of 'Brisk'.",
+      "options": [
+        "observe",
+        "assist",
+        "rapid",
+        "slow"
+      ],
+      "answer": "slow",
+      "explanation": "Brisk का अर्थ 'तेज़' है। इसका antonym 'slow' है।"
+    },
+    {
+      "id": 67,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Brisk",
+      "hindi": "तेज़",
+      "question": "What is the Hindi meaning of 'Brisk'?",
+      "options": [
+        "स्पष्टवादी",
+        "तेज़",
+        "रोकना",
+        "तेज़"
+      ],
+      "answer": "तेज़",
+      "explanation": "'Brisk' का हिंदी अर्थ 'तेज़' है।"
+    },
+    {
+      "id": 68,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Brisk",
+      "hindi": "तेज़",
+      "question": "Select the word nearest in meaning to 'Brisk'.",
+      "options": [
+        "slow",
+        "rapid",
+        "uncertain",
+        "temporary"
+      ],
+      "answer": "rapid",
+      "explanation": "'rapid' का अर्थ 'Brisk' के समान है। हिंदी अर्थ: तेज़।"
+    },
+    {
+      "id": 69,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Candid",
+      "hindi": "स्पष्टवादी",
+      "question": "Choose the synonym of 'Candid'.",
+      "options": [
+        "evasive",
+        "ignore",
+        "delay",
+        "frank"
+      ],
+      "answer": "frank",
+      "explanation": "Candid का अर्थ 'स्पष्टवादी' है। इसका synonym 'frank' है।"
+    },
+    {
+      "id": 70,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Candid",
+      "hindi": "स्पष्टवादी",
+      "question": "Choose the antonym of 'Candid'.",
+      "options": [
+        "observe",
+        "assist",
+        "frank",
+        "evasive"
+      ],
+      "answer": "evasive",
+      "explanation": "Candid का अर्थ 'स्पष्टवादी' है। इसका antonym 'evasive' है।"
+    },
+    {
+      "id": 71,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Candid",
+      "hindi": "स्पष्टवादी",
+      "question": "What is the Hindi meaning of 'Candid'?",
+      "options": [
+        "आरंभ करना",
+        "स्पष्टवादी",
+        "छिपाना",
+        "करुणा"
+      ],
+      "answer": "स्पष्टवादी",
+      "explanation": "'Candid' का हिंदी अर्थ 'स्पष्टवादी' है।"
+    },
+    {
+      "id": 72,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Candid",
+      "hindi": "स्पष्टवादी",
+      "question": "Select the word nearest in meaning to 'Candid'.",
+      "options": [
+        "evasive",
+        "temporary",
+        "uncertain",
+        "frank"
+      ],
+      "answer": "frank",
+      "explanation": "'frank' का अर्थ 'Candid' के समान है। हिंदी अर्थ: स्पष्टवादी।"
+    },
+    {
+      "id": 73,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Cease",
+      "hindi": "रोकना",
+      "question": "Choose the synonym of 'Cease'.",
+      "options": [
+        "delay",
+        "begin",
+        "stop",
+        "ignore"
+      ],
+      "answer": "stop",
+      "explanation": "Cease का अर्थ 'रोकना' है। इसका synonym 'stop' है।"
+    },
+    {
+      "id": 74,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Cease",
+      "hindi": "रोकना",
+      "question": "Choose the antonym of 'Cease'.",
+      "options": [
+        "assist",
+        "observe",
+        "stop",
+        "begin"
+      ],
+      "answer": "begin",
+      "explanation": "Cease का अर्थ 'रोकना' है। इसका antonym 'begin' है।"
+    },
+    {
+      "id": 75,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Cease",
+      "hindi": "रोकना",
+      "question": "What is the Hindi meaning of 'Cease'?",
+      "options": [
+        "रोकना",
+        "आत्मविश्वासी",
+        "परिश्रमी",
+        "घटाना"
+      ],
+      "answer": "रोकना",
+      "explanation": "'Cease' का हिंदी अर्थ 'रोकना' है।"
+    },
+    {
+      "id": 76,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Cease",
+      "hindi": "रोकना",
+      "question": "Select the word nearest in meaning to 'Cease'.",
+      "options": [
+        "stop",
+        "temporary",
+        "begin",
+        "uncertain"
+      ],
+      "answer": "stop",
+      "explanation": "'stop' का अर्थ 'Cease' के समान है। हिंदी अर्थ: रोकना।"
+    },
+    {
+      "id": 77,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Coherent",
+      "hindi": "तार्किक",
+      "question": "Choose the synonym of 'Coherent'.",
+      "options": [
+        "delay",
+        "logical",
+        "incoherent",
+        "ignore"
+      ],
+      "answer": "logical",
+      "explanation": "Coherent का अर्थ 'तार्किक' है। इसका synonym 'logical' है।"
+    },
+    {
+      "id": 78,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Coherent",
+      "hindi": "तार्किक",
+      "question": "Choose the antonym of 'Coherent'.",
+      "options": [
+        "assist",
+        "observe",
+        "incoherent",
+        "logical"
+      ],
+      "answer": "incoherent",
+      "explanation": "Coherent का अर्थ 'तार्किक' है। इसका antonym 'incoherent' है।"
+    },
+    {
+      "id": 79,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Coherent",
+      "hindi": "तार्किक",
+      "question": "What is the Hindi meaning of 'Coherent'?",
+      "options": [
+        "तार्किक",
+        "वाक्पटु",
+        "विशाल",
+        "उत्सुक"
+      ],
+      "answer": "तार्किक",
+      "explanation": "'Coherent' का हिंदी अर्थ 'तार्किक' है।"
+    },
+    {
+      "id": 80,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Coherent",
+      "hindi": "तार्किक",
+      "question": "Select the word nearest in meaning to 'Coherent'.",
+      "options": [
+        "logical",
+        "temporary",
+        "incoherent",
+        "uncertain"
+      ],
+      "answer": "logical",
+      "explanation": "'logical' का अर्थ 'Coherent' के समान है। हिंदी अर्थ: तार्किक।"
+    },
+    {
+      "id": 81,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Commence",
+      "hindi": "आरंभ करना",
+      "question": "Choose the synonym of 'Commence'.",
+      "options": [
+        "begin",
+        "ignore",
+        "finish",
+        "delay"
+      ],
+      "answer": "begin",
+      "explanation": "Commence का अर्थ 'आरंभ करना' है। इसका synonym 'begin' है।"
+    },
+    {
+      "id": 82,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Commence",
+      "hindi": "आरंभ करना",
+      "question": "Choose the antonym of 'Commence'.",
+      "options": [
+        "finish",
+        "assist",
+        "observe",
+        "begin"
+      ],
+      "answer": "finish",
+      "explanation": "Commence का अर्थ 'आरंभ करना' है। इसका antonym 'finish' है।"
+    },
+    {
+      "id": 83,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Commence",
+      "hindi": "आरंभ करना",
+      "question": "What is the Hindi meaning of 'Commence'?",
+      "options": [
+        "अक्सर",
+        "आरंभ करना",
+        "नाज़ुक",
+        "असली"
+      ],
+      "answer": "आरंभ करना",
+      "explanation": "'Commence' का हिंदी अर्थ 'आरंभ करना' है।"
+    },
+    {
+      "id": 84,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Commence",
+      "hindi": "आरंभ करना",
+      "question": "Select the word nearest in meaning to 'Commence'.",
+      "options": [
+        "temporary",
+        "finish",
+        "begin",
+        "uncertain"
+      ],
+      "answer": "begin",
+      "explanation": "'begin' का अर्थ 'Commence' के समान है। हिंदी अर्थ: आरंभ करना।"
+    },
+    {
+      "id": 85,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Compassion",
+      "hindi": "करुणा",
+      "question": "Choose the synonym of 'Compassion'.",
+      "options": [
+        "delay",
+        "sympathy",
+        "ignore",
+        "cruelty"
+      ],
+      "answer": "sympathy",
+      "explanation": "Compassion का अर्थ 'करुणा' है। इसका synonym 'sympathy' है।"
+    },
+    {
+      "id": 86,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Compassion",
+      "hindi": "करुणा",
+      "question": "Choose the antonym of 'Compassion'.",
+      "options": [
+        "observe",
+        "sympathy",
+        "assist",
+        "cruelty"
+      ],
+      "answer": "cruelty",
+      "explanation": "Compassion का अर्थ 'करुणा' है। इसका antonym 'cruelty' है।"
+    },
+    {
+      "id": 87,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Compassion",
+      "hindi": "करुणा",
+      "question": "What is the Hindi meaning of 'Compassion'?",
+      "options": [
+        "कुशल",
+        "करुणा",
+        "अपरिहार्य",
+        "विनम्र"
+      ],
+      "answer": "करुणा",
+      "explanation": "'Compassion' का हिंदी अर्थ 'करुणा' है।"
+    },
+    {
+      "id": 88,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Compassion",
+      "hindi": "करुणा",
+      "question": "Select the word nearest in meaning to 'Compassion'.",
+      "options": [
+        "uncertain",
+        "cruelty",
+        "sympathy",
+        "temporary"
+      ],
+      "answer": "sympathy",
+      "explanation": "'sympathy' का अर्थ 'Compassion' के समान है। हिंदी अर्थ: करुणा।"
+    },
+    {
+      "id": 89,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Conceal",
+      "hindi": "छिपाना",
+      "question": "Choose the synonym of 'Conceal'.",
+      "options": [
+        "delay",
+        "reveal",
+        "ignore",
+        "hide"
+      ],
+      "answer": "hide",
+      "explanation": "Conceal का अर्थ 'छिपाना' है। इसका synonym 'hide' है।"
+    },
+    {
+      "id": 90,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Conceal",
+      "hindi": "छिपाना",
+      "question": "Choose the antonym of 'Conceal'.",
+      "options": [
+        "observe",
+        "reveal",
+        "assist",
+        "hide"
+      ],
+      "answer": "reveal",
+      "explanation": "Conceal का अर्थ 'छिपाना' है। इसका antonym 'reveal' है।"
+    },
+    {
+      "id": 91,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Conceal",
+      "hindi": "छिपाना",
+      "question": "What is the Hindi meaning of 'Conceal'?",
+      "options": [
+        "सुस्त",
+        "अल्प",
+        "स्पष्ट",
+        "छिपाना"
+      ],
+      "answer": "छिपाना",
+      "explanation": "'Conceal' का हिंदी अर्थ 'छिपाना' है।"
+    },
+    {
+      "id": 92,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Conceal",
+      "hindi": "छिपाना",
+      "question": "Select the word nearest in meaning to 'Conceal'.",
+      "options": [
+        "hide",
+        "reveal",
+        "uncertain",
+        "temporary"
+      ],
+      "answer": "hide",
+      "explanation": "'hide' का अर्थ 'Conceal' के समान है। हिंदी अर्थ: छिपाना।"
+    },
+    {
+      "id": 93,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Concise",
+      "hindi": "संक्षिप्त",
+      "question": "Choose the synonym of 'Concise'.",
+      "options": [
+        "brief",
+        "lengthy",
+        "ignore",
+        "delay"
+      ],
+      "answer": "brief",
+      "explanation": "Concise का अर्थ 'संक्षिप्त' है। इसका synonym 'brief' है।"
+    },
+    {
+      "id": 94,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Concise",
+      "hindi": "संक्षिप्त",
+      "question": "Choose the antonym of 'Concise'.",
+      "options": [
+        "assist",
+        "observe",
+        "lengthy",
+        "brief"
+      ],
+      "answer": "lengthy",
+      "explanation": "Concise का अर्थ 'संक्षिप्त' है। इसका antonym 'lengthy' है।"
+    },
+    {
+      "id": 95,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Concise",
+      "hindi": "संक्षिप्त",
+      "question": "What is the Hindi meaning of 'Concise'?",
+      "options": [
+        "विवेकी",
+        "संक्षिप्त",
+        "अनिच्छुक",
+        "विश्वसनीय"
+      ],
+      "answer": "संक्षिप्त",
+      "explanation": "'Concise' का हिंदी अर्थ 'संक्षिप्त' है।"
+    },
+    {
+      "id": 96,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Concise",
+      "hindi": "संक्षिप्त",
+      "question": "Select the word nearest in meaning to 'Concise'.",
+      "options": [
+        "brief",
+        "temporary",
+        "lengthy",
+        "uncertain"
+      ],
+      "answer": "brief",
+      "explanation": "'brief' का अर्थ 'Concise' के समान है। हिंदी अर्थ: संक्षिप्त।"
+    },
+    {
+      "id": 97,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Confident",
+      "hindi": "आत्मविश्वासी",
+      "question": "Choose the synonym of 'Confident'.",
+      "options": [
+        "assured",
+        "ignore",
+        "delay",
+        "uncertain"
+      ],
+      "answer": "assured",
+      "explanation": "Confident का अर्थ 'आत्मविश्वासी' है। इसका synonym 'assured' है।"
+    },
+    {
+      "id": 98,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Confident",
+      "hindi": "आत्मविश्वासी",
+      "question": "Choose the antonym of 'Confident'.",
+      "options": [
+        "assured",
+        "uncertain",
+        "observe",
+        "assist"
+      ],
+      "answer": "uncertain",
+      "explanation": "Confident का अर्थ 'आत्मविश्वासी' है। इसका antonym 'uncertain' है।"
+    },
+    {
+      "id": 99,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Confident",
+      "hindi": "आत्मविश्वासी",
+      "question": "What is the Hindi meaning of 'Confident'?",
+      "options": [
+        "जीवंत",
+        "आत्मविश्वासी",
+        "शांत",
+        "त्याग देना"
+      ],
+      "answer": "आत्मविश्वासी",
+      "explanation": "'Confident' का हिंदी अर्थ 'आत्मविश्वासी' है।"
+    },
+    {
+      "id": 100,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Confident",
+      "hindi": "आत्मविश्वासी",
+      "question": "Select the word nearest in meaning to 'Confident'.",
+      "options": [
+        "assured",
+        "uncertain",
+        "temporary",
+        "uncertain"
+      ],
+      "answer": "assured",
+      "explanation": "'assured' का अर्थ 'Confident' के समान है। हिंदी अर्थ: आत्मविश्वासी।"
+    },
+    {
+      "id": 101,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Diligent",
+      "hindi": "परिश्रमी",
+      "question": "Choose the synonym of 'Diligent'.",
+      "options": [
+        "hardworking",
+        "delay",
+        "ignore",
+        "lazy"
+      ],
+      "answer": "hardworking",
+      "explanation": "Diligent का अर्थ 'परिश्रमी' है। इसका synonym 'hardworking' है।"
+    },
+    {
+      "id": 102,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Diligent",
+      "hindi": "परिश्रमी",
+      "question": "Choose the antonym of 'Diligent'.",
+      "options": [
+        "lazy",
+        "observe",
+        "assist",
+        "hardworking"
+      ],
+      "answer": "lazy",
+      "explanation": "Diligent का अर्थ 'परिश्रमी' है। इसका antonym 'lazy' है।"
+    },
+    {
+      "id": 103,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Diligent",
+      "hindi": "परिश्रमी",
+      "question": "What is the Hindi meaning of 'Diligent'?",
+      "options": [
+        "अपहरण करना",
+        "परिश्रमी",
+        "घृणा करना",
+        "प्रचुर"
+      ],
+      "answer": "परिश्रमी",
+      "explanation": "'Diligent' का हिंदी अर्थ 'परिश्रमी' है।"
+    },
+    {
+      "id": 104,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Diligent",
+      "hindi": "परिश्रमी",
+      "question": "Select the word nearest in meaning to 'Diligent'.",
+      "options": [
+        "lazy",
+        "uncertain",
+        "temporary",
+        "hardworking"
+      ],
+      "answer": "hardworking",
+      "explanation": "'hardworking' का अर्थ 'Diligent' के समान है। हिंदी अर्थ: परिश्रमी।"
+    },
+    {
+      "id": 105,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Diminish",
+      "hindi": "घटाना",
+      "question": "Choose the synonym of 'Diminish'.",
+      "options": [
+        "increase",
+        "reduce",
+        "delay",
+        "ignore"
+      ],
+      "answer": "reduce",
+      "explanation": "Diminish का अर्थ 'घटाना' है। इसका synonym 'reduce' है।"
+    },
+    {
+      "id": 106,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Diminish",
+      "hindi": "घटाना",
+      "question": "Choose the antonym of 'Diminish'.",
+      "options": [
+        "assist",
+        "reduce",
+        "increase",
+        "observe"
+      ],
+      "answer": "increase",
+      "explanation": "Diminish का अर्थ 'घटाना' है। इसका antonym 'increase' है।"
+    },
+    {
+      "id": 107,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Diminish",
+      "hindi": "घटाना",
+      "question": "What is the Hindi meaning of 'Diminish'?",
+      "options": [
+        "घटाना",
+        "फुर्तीला",
+        "धनी",
+        "विपत्ति"
+      ],
+      "answer": "घटाना",
+      "explanation": "'Diminish' का हिंदी अर्थ 'घटाना' है।"
+    },
+    {
+      "id": 108,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Diminish",
+      "hindi": "घटाना",
+      "question": "Select the word nearest in meaning to 'Diminish'.",
+      "options": [
+        "temporary",
+        "reduce",
+        "uncertain",
+        "increase"
+      ],
+      "answer": "reduce",
+      "explanation": "'reduce' का अर्थ 'Diminish' के समान है। हिंदी अर्थ: घटाना।"
+    },
+    {
+      "id": 109,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Dread",
+      "hindi": "भय",
+      "question": "Choose the synonym of 'Dread'.",
+      "options": [
+        "delay",
+        "courage",
+        "fear",
+        "ignore"
+      ],
+      "answer": "fear",
+      "explanation": "Dread का अर्थ 'भय' है। इसका synonym 'fear' है।"
+    },
+    {
+      "id": 110,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Dread",
+      "hindi": "भय",
+      "question": "Choose the antonym of 'Dread'.",
+      "options": [
+        "fear",
+        "courage",
+        "assist",
+        "observe"
+      ],
+      "answer": "courage",
+      "explanation": "Dread का अर्थ 'भय' है। इसका antonym 'courage' है।"
+    },
+    {
+      "id": 111,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Dread",
+      "hindi": "भय",
+      "question": "What is the Hindi meaning of 'Dread'?",
+      "options": [
+        "भय",
+        "कठिन",
+        "कृत्रिम",
+        "पर्याप्त"
+      ],
+      "answer": "भय",
+      "explanation": "'Dread' का हिंदी अर्थ 'भय' है।"
+    },
+    {
+      "id": 112,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Dread",
+      "hindi": "भय",
+      "question": "Select the word nearest in meaning to 'Dread'.",
+      "options": [
+        "fear",
+        "courage",
+        "uncertain",
+        "temporary"
+      ],
+      "answer": "fear",
+      "explanation": "'fear' का अर्थ 'Dread' के समान है। हिंदी अर्थ: भय।"
+    },
+    {
+      "id": 113,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Eager",
+      "hindi": "उत्सुक",
+      "question": "Choose the synonym of 'Eager'.",
+      "options": [
+        "delay",
+        "reluctant",
+        "ignore",
+        "keen"
+      ],
+      "answer": "keen",
+      "explanation": "Eager का अर्थ 'उत्सुक' है। इसका synonym 'keen' है।"
+    },
+    {
+      "id": 114,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Eager",
+      "hindi": "उत्सुक",
+      "question": "Choose the antonym of 'Eager'.",
+      "options": [
+        "observe",
+        "reluctant",
+        "assist",
+        "keen"
+      ],
+      "answer": "reluctant",
+      "explanation": "Eager का अर्थ 'उत्सुक' है। इसका antonym 'reluctant' है।"
+    },
+    {
+      "id": 115,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Eager",
+      "hindi": "उत्सुक",
+      "question": "What is the Hindi meaning of 'Eager'?",
+      "options": [
+        "दयालु",
+        "तेज़",
+        "उत्सुक",
+        "अजीब"
+      ],
+      "answer": "उत्सुक",
+      "explanation": "'Eager' का हिंदी अर्थ 'उत्सुक' है।"
+    },
+    {
+      "id": 116,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Eager",
+      "hindi": "उत्सुक",
+      "question": "Select the word nearest in meaning to 'Eager'.",
+      "options": [
+        "reluctant",
+        "temporary",
+        "keen",
+        "uncertain"
+      ],
+      "answer": "keen",
+      "explanation": "'keen' का अर्थ 'Eager' के समान है। हिंदी अर्थ: उत्सुक।"
+    },
+    {
+      "id": 117,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Eloquent",
+      "hindi": "वाक्पटु",
+      "question": "Choose the synonym of 'Eloquent'.",
+      "options": [
+        "delay",
+        "ignore",
+        "articulate",
+        "inarticulate"
+      ],
+      "answer": "articulate",
+      "explanation": "Eloquent का अर्थ 'वाक्पटु' है। इसका synonym 'articulate' है।"
+    },
+    {
+      "id": 118,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Eloquent",
+      "hindi": "वाक्पटु",
+      "question": "Choose the antonym of 'Eloquent'.",
+      "options": [
+        "assist",
+        "inarticulate",
+        "observe",
+        "articulate"
+      ],
+      "answer": "inarticulate",
+      "explanation": "Eloquent का अर्थ 'वाक्पटु' है। इसका antonym 'inarticulate' है।"
+    },
+    {
+      "id": 119,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Eloquent",
+      "hindi": "वाक्पटु",
+      "question": "What is the Hindi meaning of 'Eloquent'?",
+      "options": [
+        "आरंभ करना",
+        "रोकना",
+        "वाक्पटु",
+        "तार्किक"
+      ],
+      "answer": "वाक्पटु",
+      "explanation": "'Eloquent' का हिंदी अर्थ 'वाक्पटु' है।"
+    },
+    {
+      "id": 120,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Eloquent",
+      "hindi": "वाक्पटु",
+      "question": "Select the word nearest in meaning to 'Eloquent'.",
+      "options": [
+        "uncertain",
+        "temporary",
+        "articulate",
+        "inarticulate"
+      ],
+      "answer": "articulate",
+      "explanation": "'articulate' का अर्थ 'Eloquent' के समान है। हिंदी अर्थ: वाक्पटु।"
+    },
+    {
+      "id": 121,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Enormous",
+      "hindi": "विशाल",
+      "question": "Choose the synonym of 'Enormous'.",
+      "options": [
+        "ignore",
+        "tiny",
+        "delay",
+        "huge"
+      ],
+      "answer": "huge",
+      "explanation": "Enormous का अर्थ 'विशाल' है। इसका synonym 'huge' है।"
+    },
+    {
+      "id": 122,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Enormous",
+      "hindi": "विशाल",
+      "question": "Choose the antonym of 'Enormous'.",
+      "options": [
+        "tiny",
+        "observe",
+        "assist",
+        "huge"
+      ],
+      "answer": "tiny",
+      "explanation": "Enormous का अर्थ 'विशाल' है। इसका antonym 'tiny' है।"
+    },
+    {
+      "id": 123,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Enormous",
+      "hindi": "विशाल",
+      "question": "What is the Hindi meaning of 'Enormous'?",
+      "options": [
+        "संक्षिप्त",
+        "आत्मविश्वासी",
+        "छिपाना",
+        "विशाल"
+      ],
+      "answer": "विशाल",
+      "explanation": "'Enormous' का हिंदी अर्थ 'विशाल' है।"
+    },
+    {
+      "id": 124,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Enormous",
+      "hindi": "विशाल",
+      "question": "Select the word nearest in meaning to 'Enormous'.",
+      "options": [
+        "tiny",
+        "huge",
+        "temporary",
+        "uncertain"
+      ],
+      "answer": "huge",
+      "explanation": "'huge' का अर्थ 'Enormous' के समान है। हिंदी अर्थ: विशाल।"
+    },
+    {
+      "id": 125,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Explicit",
+      "hindi": "स्पष्ट",
+      "question": "Choose the synonym of 'Explicit'.",
+      "options": [
+        "ignore",
+        "delay",
+        "clear",
+        "vague"
+      ],
+      "answer": "clear",
+      "explanation": "Explicit का अर्थ 'स्पष्ट' है। इसका synonym 'clear' है।"
+    },
+    {
+      "id": 126,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Explicit",
+      "hindi": "स्पष्ट",
+      "question": "Choose the antonym of 'Explicit'.",
+      "options": [
+        "observe",
+        "clear",
+        "assist",
+        "vague"
+      ],
+      "answer": "vague",
+      "explanation": "Explicit का अर्थ 'स्पष्ट' है। इसका antonym 'vague' है।"
+    },
+    {
+      "id": 127,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Explicit",
+      "hindi": "स्पष्ट",
+      "question": "What is the Hindi meaning of 'Explicit'?",
+      "options": [
+        "घटाना",
+        "उत्सुक",
+        "भय",
+        "स्पष्ट"
+      ],
+      "answer": "स्पष्ट",
+      "explanation": "'Explicit' का हिंदी अर्थ 'स्पष्ट' है।"
+    },
+    {
+      "id": 128,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Explicit",
+      "hindi": "स्पष्ट",
+      "question": "Select the word nearest in meaning to 'Explicit'.",
+      "options": [
+        "clear",
+        "uncertain",
+        "temporary",
+        "vague"
+      ],
+      "answer": "clear",
+      "explanation": "'clear' का अर्थ 'Explicit' के समान है। हिंदी अर्थ: स्पष्ट।"
+    },
+    {
+      "id": 129,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Fragile",
+      "hindi": "नाज़ुक",
+      "question": "Choose the synonym of 'Fragile'.",
+      "options": [
+        "delay",
+        "sturdy",
+        "delicate",
+        "ignore"
+      ],
+      "answer": "delicate",
+      "explanation": "Fragile का अर्थ 'नाज़ुक' है। इसका synonym 'delicate' है।"
+    },
+    {
+      "id": 130,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Fragile",
+      "hindi": "नाज़ुक",
+      "question": "Choose the antonym of 'Fragile'.",
+      "options": [
+        "sturdy",
+        "assist",
+        "delicate",
+        "observe"
+      ],
+      "answer": "sturdy",
+      "explanation": "Fragile का अर्थ 'नाज़ुक' है। इसका antonym 'sturdy' है।"
+    },
+    {
+      "id": 131,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Fragile",
+      "hindi": "नाज़ुक",
+      "question": "What is the Hindi meaning of 'Fragile'?",
+      "options": [
+        "नाज़ुक",
+        "नाज़ुक",
+        "विशाल",
+        "स्पष्ट"
+      ],
+      "answer": "नाज़ुक",
+      "explanation": "'Fragile' का हिंदी अर्थ 'नाज़ुक' है।"
+    },
+    {
+      "id": 132,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Fragile",
+      "hindi": "नाज़ुक",
+      "question": "Select the word nearest in meaning to 'Fragile'.",
+      "options": [
+        "uncertain",
+        "sturdy",
+        "delicate",
+        "temporary"
+      ],
+      "answer": "delicate",
+      "explanation": "'delicate' का अर्थ 'Fragile' के समान है। हिंदी अर्थ: नाज़ुक।"
+    },
+    {
+      "id": 133,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Frequent",
+      "hindi": "अक्सर",
+      "question": "Choose the synonym of 'Frequent'.",
+      "options": [
+        "common",
+        "ignore",
+        "rare",
+        "delay"
+      ],
+      "answer": "common",
+      "explanation": "Frequent का अर्थ 'अक्सर' है। इसका synonym 'common' है।"
+    },
+    {
+      "id": 134,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Frequent",
+      "hindi": "अक्सर",
+      "question": "Choose the antonym of 'Frequent'.",
+      "options": [
+        "common",
+        "rare",
+        "assist",
+        "observe"
+      ],
+      "answer": "rare",
+      "explanation": "Frequent का अर्थ 'अक्सर' है। इसका antonym 'rare' है।"
+    },
+    {
+      "id": 135,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Frequent",
+      "hindi": "अक्सर",
+      "question": "What is the Hindi meaning of 'Frequent'?",
+      "options": [
+        "अक्सर",
+        "असली",
+        "विनम्र",
+        "शत्रुतापूर्ण"
+      ],
+      "answer": "अक्सर",
+      "explanation": "'Frequent' का हिंदी अर्थ 'अक्सर' है।"
+    },
+    {
+      "id": 136,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Frequent",
+      "hindi": "अक्सर",
+      "question": "Select the word nearest in meaning to 'Frequent'.",
+      "options": [
+        "rare",
+        "common",
+        "uncertain",
+        "temporary"
+      ],
+      "answer": "common",
+      "explanation": "'common' का अर्थ 'Frequent' के समान है। हिंदी अर्थ: अक्सर।"
+    },
+    {
+      "id": 137,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Genuine",
+      "hindi": "असली",
+      "question": "Choose the synonym of 'Genuine'.",
+      "options": [
+        "ignore",
+        "fake",
+        "delay",
+        "authentic"
+      ],
+      "answer": "authentic",
+      "explanation": "Genuine का अर्थ 'असली' है। इसका synonym 'authentic' है।"
+    },
+    {
+      "id": 138,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Genuine",
+      "hindi": "असली",
+      "question": "Choose the antonym of 'Genuine'.",
+      "options": [
+        "fake",
+        "assist",
+        "observe",
+        "authentic"
+      ],
+      "answer": "fake",
+      "explanation": "Genuine का अर्थ 'असली' है। इसका antonym 'fake' है।"
+    },
+    {
+      "id": 139,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Genuine",
+      "hindi": "असली",
+      "question": "What is the Hindi meaning of 'Genuine'?",
+      "options": [
+        "सुस्त",
+        "कुशल",
+        "जोखिम",
+        "असली"
+      ],
+      "answer": "असली",
+      "explanation": "'Genuine' का हिंदी अर्थ 'असली' है।"
+    },
+    {
+      "id": 140,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Genuine",
+      "hindi": "असली",
+      "question": "Select the word nearest in meaning to 'Genuine'.",
+      "options": [
+        "uncertain",
+        "fake",
+        "temporary",
+        "authentic"
+      ],
+      "answer": "authentic",
+      "explanation": "'authentic' का अर्थ 'Genuine' के समान है। हिंदी अर्थ: असली।"
+    },
+    {
+      "id": 141,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Hostile",
+      "hindi": "शत्रुतापूर्ण",
+      "question": "Choose the synonym of 'Hostile'.",
+      "options": [
+        "delay",
+        "friendly",
+        "ignore",
+        "unfriendly"
+      ],
+      "answer": "unfriendly",
+      "explanation": "Hostile का अर्थ 'शत्रुतापूर्ण' है। इसका synonym 'unfriendly' है।"
+    },
+    {
+      "id": 142,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Hostile",
+      "hindi": "शत्रुतापूर्ण",
+      "question": "Choose the antonym of 'Hostile'.",
+      "options": [
+        "assist",
+        "unfriendly",
+        "friendly",
+        "observe"
+      ],
+      "answer": "friendly",
+      "explanation": "Hostile का अर्थ 'शत्रुतापूर्ण' है। इसका antonym 'friendly' है।"
+    },
+    {
+      "id": 143,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Hostile",
+      "hindi": "शत्रुतापूर्ण",
+      "question": "What is the Hindi meaning of 'Hostile'?",
+      "options": [
+        "विश्वसनीय",
+        "अप्रचलित",
+        "शत्रुतापूर्ण",
+        "अल्प"
+      ],
+      "answer": "शत्रुतापूर्ण",
+      "explanation": "'Hostile' का हिंदी अर्थ 'शत्रुतापूर्ण' है।"
+    },
+    {
+      "id": 144,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Hostile",
+      "hindi": "शत्रुतापूर्ण",
+      "question": "Select the word nearest in meaning to 'Hostile'.",
+      "options": [
+        "uncertain",
+        "friendly",
+        "unfriendly",
+        "temporary"
+      ],
+      "answer": "unfriendly",
+      "explanation": "'unfriendly' का अर्थ 'Hostile' के समान है। हिंदी अर्थ: शत्रुतापूर्ण।"
+    },
+    {
+      "id": 145,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Humble",
+      "hindi": "विनम्र",
+      "question": "Choose the synonym of 'Humble'.",
+      "options": [
+        "arrogant",
+        "modest",
+        "ignore",
+        "delay"
+      ],
+      "answer": "modest",
+      "explanation": "Humble का अर्थ 'विनम्र' है। इसका synonym 'modest' है।"
+    },
+    {
+      "id": 146,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Humble",
+      "hindi": "विनम्र",
+      "question": "Choose the antonym of 'Humble'.",
+      "options": [
+        "assist",
+        "observe",
+        "arrogant",
+        "modest"
+      ],
+      "answer": "arrogant",
+      "explanation": "Humble का अर्थ 'विनम्र' है। इसका antonym 'arrogant' है।"
+    },
+    {
+      "id": 147,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Humble",
+      "hindi": "विनम्र",
+      "question": "What is the Hindi meaning of 'Humble'?",
+      "options": [
+        "विनम्र",
+        "दुर्लभ",
+        "शांत",
+        "अनिच्छुक"
+      ],
+      "answer": "विनम्र",
+      "explanation": "'Humble' का हिंदी अर्थ 'विनम्र' है।"
+    },
+    {
+      "id": 148,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Humble",
+      "hindi": "विनम्र",
+      "question": "Select the word nearest in meaning to 'Humble'.",
+      "options": [
+        "arrogant",
+        "modest",
+        "uncertain",
+        "temporary"
+      ],
+      "answer": "modest",
+      "explanation": "'modest' का अर्थ 'Humble' के समान है। हिंदी अर्थ: विनम्र।"
+    },
+    {
+      "id": 149,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Inevitable",
+      "hindi": "अपरिहार्य",
+      "question": "Choose the synonym of 'Inevitable'.",
+      "options": [
+        "ignore",
+        "avoidable",
+        "delay",
+        "unavoidable"
+      ],
+      "answer": "unavoidable",
+      "explanation": "Inevitable का अर्थ 'अपरिहार्य' है। इसका synonym 'unavoidable' है।"
+    },
+    {
+      "id": 150,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Inevitable",
+      "hindi": "अपरिहार्य",
+      "question": "Choose the antonym of 'Inevitable'.",
+      "options": [
+        "observe",
+        "avoidable",
+        "unavoidable",
+        "assist"
+      ],
+      "answer": "avoidable",
+      "explanation": "Inevitable का अर्थ 'अपरिहार्य' है। इसका antonym 'avoidable' है।"
+    },
+    {
+      "id": 151,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Inevitable",
+      "hindi": "अपरिहार्य",
+      "question": "What is the Hindi meaning of 'Inevitable'?",
+      "options": [
+        "त्याग देना",
+        "अपरिहार्य",
+        "कम होना",
+        "अपहरण करना"
+      ],
+      "answer": "अपरिहार्य",
+      "explanation": "'Inevitable' का हिंदी अर्थ 'अपरिहार्य' है।"
+    },
+    {
+      "id": 152,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Inevitable",
+      "hindi": "अपरिहार्य",
+      "question": "Select the word nearest in meaning to 'Inevitable'.",
+      "options": [
+        "avoidable",
+        "unavoidable",
+        "uncertain",
+        "temporary"
+      ],
+      "answer": "unavoidable",
+      "explanation": "'unavoidable' का अर्थ 'Inevitable' के समान है। हिंदी अर्थ: अपरिहार्य।"
+    },
+    {
+      "id": 153,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Ingenious",
+      "hindi": "कुशल",
+      "question": "Choose the synonym of 'Ingenious'.",
+      "options": [
+        "unintelligent",
+        "ignore",
+        "clever",
+        "delay"
+      ],
+      "answer": "clever",
+      "explanation": "Ingenious का अर्थ 'कुशल' है। इसका synonym 'clever' है।"
+    },
+    {
+      "id": 154,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Ingenious",
+      "hindi": "कुशल",
+      "question": "Choose the antonym of 'Ingenious'.",
+      "options": [
+        "unintelligent",
+        "assist",
+        "observe",
+        "clever"
+      ],
+      "answer": "unintelligent",
+      "explanation": "Ingenious का अर्थ 'कुशल' है। इसका antonym 'unintelligent' है।"
+    },
+    {
+      "id": 155,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Ingenious",
+      "hindi": "कुशल",
+      "question": "What is the Hindi meaning of 'Ingenious'?",
+      "options": [
+        "कुशल",
+        "प्रचुर",
+        "विपत्ति",
+        "सटीक"
+      ],
+      "answer": "कुशल",
+      "explanation": "'Ingenious' का हिंदी अर्थ 'कुशल' है।"
+    },
+    {
+      "id": 156,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Ingenious",
+      "hindi": "कुशल",
+      "question": "Select the word nearest in meaning to 'Ingenious'.",
+      "options": [
+        "uncertain",
+        "clever",
+        "unintelligent",
+        "temporary"
+      ],
+      "answer": "clever",
+      "explanation": "'clever' का अर्थ 'Ingenious' के समान है। हिंदी अर्थ: कुशल।"
+    },
+    {
+      "id": 157,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Jeopardy",
+      "hindi": "जोखिम",
+      "question": "Choose the synonym of 'Jeopardy'.",
+      "options": [
+        "safety",
+        "ignore",
+        "danger",
+        "delay"
+      ],
+      "answer": "danger",
+      "explanation": "Jeopardy का अर्थ 'जोखिम' है। इसका synonym 'danger' है।"
+    },
+    {
+      "id": 158,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Jeopardy",
+      "hindi": "जोखिम",
+      "question": "Choose the antonym of 'Jeopardy'.",
+      "options": [
+        "observe",
+        "assist",
+        "safety",
+        "danger"
+      ],
+      "answer": "safety",
+      "explanation": "Jeopardy का अर्थ 'जोखिम' है। इसका antonym 'safety' है।"
+    },
+    {
+      "id": 159,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Jeopardy",
+      "hindi": "जोखिम",
+      "question": "What is the Hindi meaning of 'Jeopardy'?",
+      "options": [
+        "कम करना",
+        "फुर्तीला",
+        "जोखिम",
+        "पर्याप्त"
+      ],
+      "answer": "जोखिम",
+      "explanation": "'Jeopardy' का हिंदी अर्थ 'जोखिम' है।"
+    },
+    {
+      "id": 160,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Jeopardy",
+      "hindi": "जोखिम",
+      "question": "Select the word nearest in meaning to 'Jeopardy'.",
+      "options": [
+        "temporary",
+        "safety",
+        "uncertain",
+        "danger"
+      ],
+      "answer": "danger",
+      "explanation": "'danger' का अर्थ 'Jeopardy' के समान है। हिंदी अर्थ: जोखिम।"
+    },
+    {
+      "id": 161,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Lethargic",
+      "hindi": "सुस्त",
+      "question": "Choose the synonym of 'Lethargic'.",
+      "options": [
+        "delay",
+        "sluggish",
+        "ignore",
+        "energetic"
+      ],
+      "answer": "sluggish",
+      "explanation": "Lethargic का अर्थ 'सुस्त' है। इसका synonym 'sluggish' है।"
+    },
+    {
+      "id": 162,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Lethargic",
+      "hindi": "सुस्त",
+      "question": "Choose the antonym of 'Lethargic'.",
+      "options": [
+        "sluggish",
+        "observe",
+        "assist",
+        "energetic"
+      ],
+      "answer": "energetic",
+      "explanation": "Lethargic का अर्थ 'सुस्त' है। इसका antonym 'energetic' है।"
+    },
+    {
+      "id": 163,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Lethargic",
+      "hindi": "सुस्त",
+      "question": "What is the Hindi meaning of 'Lethargic'?",
+      "options": [
+        "कृत्रिम",
+        "सुस्त",
+        "साहसी",
+        "दयालु"
+      ],
+      "answer": "सुस्त",
+      "explanation": "'Lethargic' का हिंदी अर्थ 'सुस्त' है।"
+    },
+    {
+      "id": 164,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Lethargic",
+      "hindi": "सुस्त",
+      "question": "Select the word nearest in meaning to 'Lethargic'.",
+      "options": [
+        "temporary",
+        "energetic",
+        "uncertain",
+        "sluggish"
+      ],
+      "answer": "sluggish",
+      "explanation": "'sluggish' का अर्थ 'Lethargic' के समान है। हिंदी अर्थ: सुस्त।"
+    },
+    {
+      "id": 165,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Lucid",
+      "hindi": "स्पष्ट",
+      "question": "Choose the synonym of 'Lucid'.",
+      "options": [
+        "ignore",
+        "confusing",
+        "delay",
+        "intelligible"
+      ],
+      "answer": "intelligible",
+      "explanation": "Lucid का अर्थ 'स्पष्ट' है। इसका synonym 'intelligible' है।"
+    },
+    {
+      "id": 166,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Lucid",
+      "hindi": "स्पष्ट",
+      "question": "Choose the antonym of 'Lucid'.",
+      "options": [
+        "confusing",
+        "observe",
+        "assist",
+        "intelligible"
+      ],
+      "answer": "confusing",
+      "explanation": "Lucid का अर्थ 'स्पष्ट' है। इसका antonym 'confusing' है।"
+    },
+    {
+      "id": 167,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Lucid",
+      "hindi": "स्पष्ट",
+      "question": "What is the Hindi meaning of 'Lucid'?",
+      "options": [
+        "स्पष्टवादी",
+        "रोकना",
+        "स्पष्ट",
+        "तेज़"
+      ],
+      "answer": "स्पष्ट",
+      "explanation": "'Lucid' का हिंदी अर्थ 'स्पष्ट' है।"
+    },
+    {
+      "id": 168,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Lucid",
+      "hindi": "स्पष्ट",
+      "question": "Select the word nearest in meaning to 'Lucid'.",
+      "options": [
+        "temporary",
+        "confusing",
+        "uncertain",
+        "intelligible"
+      ],
+      "answer": "intelligible",
+      "explanation": "'intelligible' का अर्थ 'Lucid' के समान है। हिंदी अर्थ: स्पष्ट।"
+    },
+    {
+      "id": 169,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Meagre",
+      "hindi": "अल्प",
+      "question": "Choose the synonym of 'Meagre'.",
+      "options": [
+        "abundant",
+        "scanty",
+        "delay",
+        "ignore"
+      ],
+      "answer": "scanty",
+      "explanation": "Meagre का अर्थ 'अल्प' है। इसका synonym 'scanty' है।"
+    },
+    {
+      "id": 170,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Meagre",
+      "hindi": "अल्प",
+      "question": "Choose the antonym of 'Meagre'.",
+      "options": [
+        "abundant",
+        "scanty",
+        "observe",
+        "assist"
+      ],
+      "answer": "abundant",
+      "explanation": "Meagre का अर्थ 'अल्प' है। इसका antonym 'abundant' है।"
+    },
+    {
+      "id": 171,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Meagre",
+      "hindi": "अल्प",
+      "question": "What is the Hindi meaning of 'Meagre'?",
+      "options": [
+        "करुणा",
+        "अल्प",
+        "आरंभ करना",
+        "छिपाना"
+      ],
+      "answer": "अल्प",
+      "explanation": "'Meagre' का हिंदी अर्थ 'अल्प' है।"
+    },
+    {
+      "id": 172,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Meagre",
+      "hindi": "अल्प",
+      "question": "Select the word nearest in meaning to 'Meagre'.",
+      "options": [
+        "abundant",
+        "temporary",
+        "scanty",
+        "uncertain"
+      ],
+      "answer": "scanty",
+      "explanation": "'scanty' का अर्थ 'Meagre' के समान है। हिंदी अर्थ: अल्प।"
+    },
+    {
+      "id": 173,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Obsolete",
+      "hindi": "अप्रचलित",
+      "question": "Choose the synonym of 'Obsolete'.",
+      "options": [
+        "outdated",
+        "delay",
+        "current",
+        "ignore"
+      ],
+      "answer": "outdated",
+      "explanation": "Obsolete का अर्थ 'अप्रचलित' है। इसका synonym 'outdated' है।"
+    },
+    {
+      "id": 174,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Obsolete",
+      "hindi": "अप्रचलित",
+      "question": "Choose the antonym of 'Obsolete'.",
+      "options": [
+        "assist",
+        "observe",
+        "outdated",
+        "current"
+      ],
+      "answer": "current",
+      "explanation": "Obsolete का अर्थ 'अप्रचलित' है। इसका antonym 'current' है।"
+    },
+    {
+      "id": 175,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Obsolete",
+      "hindi": "अप्रचलित",
+      "question": "What is the Hindi meaning of 'Obsolete'?",
+      "options": [
+        "आत्मविश्वासी",
+        "परिश्रमी",
+        "अप्रचलित",
+        "घटाना"
+      ],
+      "answer": "अप्रचलित",
+      "explanation": "'Obsolete' का हिंदी अर्थ 'अप्रचलित' है।"
+    },
+    {
+      "id": 176,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Obsolete",
+      "hindi": "अप्रचलित",
+      "question": "Select the word nearest in meaning to 'Obsolete'.",
+      "options": [
+        "current",
+        "uncertain",
+        "temporary",
+        "outdated"
+      ],
+      "answer": "outdated",
+      "explanation": "'outdated' का अर्थ 'Obsolete' के समान है। हिंदी अर्थ: अप्रचलित।"
+    },
+    {
+      "id": 177,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Plausible",
+      "hindi": "विश्वसनीय",
+      "question": "Choose the synonym of 'Plausible'.",
+      "options": [
+        "believable",
+        "ignore",
+        "delay",
+        "implausible"
+      ],
+      "answer": "believable",
+      "explanation": "Plausible का अर्थ 'विश्वसनीय' है। इसका synonym 'believable' है।"
+    },
+    {
+      "id": 178,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Plausible",
+      "hindi": "विश्वसनीय",
+      "question": "Choose the antonym of 'Plausible'.",
+      "options": [
+        "observe",
+        "believable",
+        "assist",
+        "implausible"
+      ],
+      "answer": "implausible",
+      "explanation": "Plausible का अर्थ 'विश्वसनीय' है। इसका antonym 'implausible' है।"
+    },
+    {
+      "id": 179,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Plausible",
+      "hindi": "विश्वसनीय",
+      "question": "What is the Hindi meaning of 'Plausible'?",
+      "options": [
+        "विशाल",
+        "वाक्पटु",
+        "विश्वसनीय",
+        "उत्सुक"
+      ],
+      "answer": "विश्वसनीय",
+      "explanation": "'Plausible' का हिंदी अर्थ 'विश्वसनीय' है।"
+    },
+    {
+      "id": 180,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Plausible",
+      "hindi": "विश्वसनीय",
+      "question": "Select the word nearest in meaning to 'Plausible'.",
+      "options": [
+        "temporary",
+        "uncertain",
+        "believable",
+        "implausible"
+      ],
+      "answer": "believable",
+      "explanation": "'believable' का अर्थ 'Plausible' के समान है। हिंदी अर्थ: विश्वसनीय।"
+    },
+    {
+      "id": 181,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Prudent",
+      "hindi": "विवेकी",
+      "question": "Choose the synonym of 'Prudent'.",
+      "options": [
+        "ignore",
+        "foolish",
+        "delay",
+        "wise"
+      ],
+      "answer": "wise",
+      "explanation": "Prudent का अर्थ 'विवेकी' है। इसका synonym 'wise' है।"
+    },
+    {
+      "id": 182,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Prudent",
+      "hindi": "विवेकी",
+      "question": "Choose the antonym of 'Prudent'.",
+      "options": [
+        "assist",
+        "foolish",
+        "wise",
+        "observe"
+      ],
+      "answer": "foolish",
+      "explanation": "Prudent का अर्थ 'विवेकी' है। इसका antonym 'foolish' है।"
+    },
+    {
+      "id": 183,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Prudent",
+      "hindi": "विवेकी",
+      "question": "What is the Hindi meaning of 'Prudent'?",
+      "options": [
+        "नाज़ुक",
+        "अक्सर",
+        "असली",
+        "विवेकी"
+      ],
+      "answer": "विवेकी",
+      "explanation": "'Prudent' का हिंदी अर्थ 'विवेकी' है।"
+    },
+    {
+      "id": 184,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Prudent",
+      "hindi": "विवेकी",
+      "question": "Select the word nearest in meaning to 'Prudent'.",
+      "options": [
+        "foolish",
+        "temporary",
+        "wise",
+        "uncertain"
+      ],
+      "answer": "wise",
+      "explanation": "'wise' का अर्थ 'Prudent' के समान है। हिंदी अर्थ: विवेकी।"
+    },
+    {
+      "id": 185,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Reluctant",
+      "hindi": "अनिच्छुक",
+      "question": "Choose the synonym of 'Reluctant'.",
+      "options": [
+        "eager",
+        "ignore",
+        "delay",
+        "unwilling"
+      ],
+      "answer": "unwilling",
+      "explanation": "Reluctant का अर्थ 'अनिच्छुक' है। इसका synonym 'unwilling' है।"
+    },
+    {
+      "id": 186,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Reluctant",
+      "hindi": "अनिच्छुक",
+      "question": "Choose the antonym of 'Reluctant'.",
+      "options": [
+        "eager",
+        "unwilling",
+        "observe",
+        "assist"
+      ],
+      "answer": "eager",
+      "explanation": "Reluctant का अर्थ 'अनिच्छुक' है। इसका antonym 'eager' है।"
+    },
+    {
+      "id": 187,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Reluctant",
+      "hindi": "अनिच्छुक",
+      "question": "What is the Hindi meaning of 'Reluctant'?",
+      "options": [
+        "कुशल",
+        "अनिच्छुक",
+        "विनम्र",
+        "अपरिहार्य"
+      ],
+      "answer": "अनिच्छुक",
+      "explanation": "'Reluctant' का हिंदी अर्थ 'अनिच्छुक' है।"
+    },
+    {
+      "id": 188,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Reluctant",
+      "hindi": "अनिच्छुक",
+      "question": "Select the word nearest in meaning to 'Reluctant'.",
+      "options": [
+        "uncertain",
+        "unwilling",
+        "temporary",
+        "eager"
+      ],
+      "answer": "unwilling",
+      "explanation": "'unwilling' का अर्थ 'Reluctant' के समान है। हिंदी अर्थ: अनिच्छुक।"
+    },
+    {
+      "id": 189,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Scarce",
+      "hindi": "दुर्लभ",
+      "question": "Choose the synonym of 'Scarce'.",
+      "options": [
+        "rare",
+        "abundant",
+        "ignore",
+        "delay"
+      ],
+      "answer": "rare",
+      "explanation": "Scarce का अर्थ 'दुर्लभ' है। इसका synonym 'rare' है।"
+    },
+    {
+      "id": 190,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Scarce",
+      "hindi": "दुर्लभ",
+      "question": "Choose the antonym of 'Scarce'.",
+      "options": [
+        "assist",
+        "rare",
+        "observe",
+        "abundant"
+      ],
+      "answer": "abundant",
+      "explanation": "Scarce का अर्थ 'दुर्लभ' है। इसका antonym 'abundant' है।"
+    },
+    {
+      "id": 191,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Scarce",
+      "hindi": "दुर्लभ",
+      "question": "What is the Hindi meaning of 'Scarce'?",
+      "options": [
+        "दुर्लभ",
+        "स्पष्ट",
+        "अल्प",
+        "सुस्त"
+      ],
+      "answer": "दुर्लभ",
+      "explanation": "'Scarce' का हिंदी अर्थ 'दुर्लभ' है।"
+    },
+    {
+      "id": 192,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Scarce",
+      "hindi": "दुर्लभ",
+      "question": "Select the word nearest in meaning to 'Scarce'.",
+      "options": [
+        "temporary",
+        "rare",
+        "abundant",
+        "uncertain"
+      ],
+      "answer": "rare",
+      "explanation": "'rare' का अर्थ 'Scarce' के समान है। हिंदी अर्थ: दुर्लभ।"
+    },
+    {
+      "id": 193,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Tranquil",
+      "hindi": "शांत",
+      "question": "Choose the synonym of 'Tranquil'.",
+      "options": [
+        "ignore",
+        "agitated",
+        "peaceful",
+        "delay"
+      ],
+      "answer": "peaceful",
+      "explanation": "Tranquil का अर्थ 'शांत' है। इसका synonym 'peaceful' है।"
+    },
+    {
+      "id": 194,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Tranquil",
+      "hindi": "शांत",
+      "question": "Choose the antonym of 'Tranquil'.",
+      "options": [
+        "peaceful",
+        "observe",
+        "assist",
+        "agitated"
+      ],
+      "answer": "agitated",
+      "explanation": "Tranquil का अर्थ 'शांत' है। इसका antonym 'agitated' है।"
+    },
+    {
+      "id": 195,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Tranquil",
+      "hindi": "शांत",
+      "question": "What is the Hindi meaning of 'Tranquil'?",
+      "options": [
+        "विश्वसनीय",
+        "विवेकी",
+        "शांत",
+        "अनिच्छुक"
+      ],
+      "answer": "शांत",
+      "explanation": "'Tranquil' का हिंदी अर्थ 'शांत' है।"
+    },
+    {
+      "id": 196,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Tranquil",
+      "hindi": "शांत",
+      "question": "Select the word nearest in meaning to 'Tranquil'.",
+      "options": [
+        "uncertain",
+        "agitated",
+        "temporary",
+        "peaceful"
+      ],
+      "answer": "peaceful",
+      "explanation": "'peaceful' का अर्थ 'Tranquil' के समान है। हिंदी अर्थ: शांत।"
+    },
+    {
+      "id": 197,
+      "topic": "Synonyms",
+      "level": "Moderate",
+      "word": "Vivid",
+      "hindi": "जीवंत",
+      "question": "Choose the synonym of 'Vivid'.",
+      "options": [
+        "dull",
+        "ignore",
+        "delay",
+        "graphic"
+      ],
+      "answer": "graphic",
+      "explanation": "Vivid का अर्थ 'जीवंत' है। इसका synonym 'graphic' है।"
+    },
+    {
+      "id": 198,
+      "topic": "Antonyms",
+      "level": "Moderate",
+      "word": "Vivid",
+      "hindi": "जीवंत",
+      "question": "Choose the antonym of 'Vivid'.",
+      "options": [
+        "observe",
+        "graphic",
+        "assist",
+        "dull"
+      ],
+      "answer": "dull",
+      "explanation": "Vivid का अर्थ 'जीवंत' है। इसका antonym 'dull' है।"
+    },
+    {
+      "id": 199,
+      "topic": "Hindi Meaning",
+      "level": "Easy",
+      "word": "Vivid",
+      "hindi": "जीवंत",
+      "question": "What is the Hindi meaning of 'Vivid'?",
+      "options": [
+        "जीवंत",
+        "शांत",
+        "त्याग देना",
+        "जीवंत"
+      ],
+      "answer": "जीवंत",
+      "explanation": "'Vivid' का हिंदी अर्थ 'जीवंत' है।"
+    },
+    {
+      "id": 200,
+      "topic": "Synonyms",
+      "level": "Hard",
+      "word": "Vivid",
+      "hindi": "जीवंत",
+      "question": "Select the word nearest in meaning to 'Vivid'.",
+      "options": [
+        "dull",
+        "uncertain",
+        "temporary",
+        "graphic"
+      ],
+      "answer": "graphic",
+      "explanation": "'graphic' का अर्थ 'Vivid' के समान है। हिंदी अर्थ: जीवंत।"
+    }
+  ]
+}
