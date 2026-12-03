@@ -41,6 +41,45 @@ enum class HubGameId(
     val popularityRank: Int,
     val newestRank: Int,
 ) {
+    SCIENCE_CLASS_9(
+        destination = GameZoneDestination.SCIENCE_CLASS_9,
+        title = "Science – Class 9",
+        shortDescription = "NCERT कक्षा 9 संपूर्ण डिजिटल पुस्तक",
+        featuredSubtitle = "भौतिकी, रसायन, जीव विज्ञान • 12+3 अध्याय • चित्र, हल व रिपोर्ट!",
+        promoBadge = "NEW",
+        badgeColor = Color(0xFF00C853),
+        accentColor = Color(0xFF38BDF8),
+        levelRangeLabel = "15 Chapters",
+        categories = setOf(HubGameCategory.BRAIN, HubGameCategory.MEMORY),
+        popularityRank = 0,
+        newestRank = 0,
+    ),
+    SCIENCE_CLASS_8(
+        destination = GameZoneDestination.SCIENCE_CLASS_8,
+        title = "Science – Class 8",
+        shortDescription = "कक्षा 8 विज्ञान • 1,440 प्रश्न",
+        featuredSubtitle = "भौतिक, रसायन व जीव विज्ञान • 24 NCERT अध्याय • 20s क्विज़!",
+        promoBadge = "NEW",
+        badgeColor = Color(0xFF00C853),
+        accentColor = Color(0xFF38BDF8),
+        levelRangeLabel = "24 Chapters",
+        categories = setOf(HubGameCategory.BRAIN, HubGameCategory.MEMORY),
+        popularityRank = 0,
+        newestRank = 0,
+    ),
+    PERIODIC_TABLE_MASTER(
+        destination = GameZoneDestination.PERIODIC_TABLE_MASTER,
+        title = "PERIODIC TABLE MASTER",
+        shortDescription = "Learn All 118 Elements",
+        featuredSubtitle = "Interactive 3D Periodic Table in Hindi & English with Bohr Atom & 15s Chemistry Quiz!",
+        promoBadge = "NEW",
+        badgeColor = Color(0xFF00C853),
+        accentColor = Color(0xFF28D7FF),
+        levelRangeLabel = "118 Elements",
+        categories = setOf(HubGameCategory.BRAIN, HubGameCategory.MEMORY),
+        popularityRank = 0,
+        newestRank = 0,
+    ),
     PUZZLE_2048(
         destination = GameZoneDestination.PUZZLE_2048,
         title = "2048 Puzzle Master",
@@ -54,6 +93,19 @@ enum class HubGameId(
         popularityRank = 1,
         newestRank = 2,
     ),
+    VOCABULARY_MASTER(
+        destination = GameZoneDestination.VOCABULARY_MASTER,
+        title = "Vocabulary Master",
+        shortDescription = "500 SSC Words • Hindi & Quiz",
+        featuredSubtitle = "500 verified SSC CGL/CHSL words with Hindi meanings, audio & 15s quizzes!",
+        promoBadge = "NEW",
+        badgeColor = Color(0xFF00C853),
+        accentColor = Color(0xFF28D7FF),
+        levelRangeLabel = "20 Levels",
+        categories = setOf(HubGameCategory.BRAIN, HubGameCategory.MEMORY),
+        popularityRank = 1,
+        newestRank = 0,
+    ),
     CUBE_MASTER(
         destination = GameZoneDestination.CUBE_MASTER,
         title = "CUBE MASTER",
@@ -65,7 +117,7 @@ enum class HubGameId(
         levelRangeLabel = "1³–100³",
         categories = setOf(HubGameCategory.MATH, HubGameCategory.BRAIN, HubGameCategory.MEMORY),
         popularityRank = 2,
-        newestRank = 0,
+        newestRank = 1,
     ),
     SQUARE_MASTER(
         destination = GameZoneDestination.SQUARE_MASTER,
@@ -174,9 +226,12 @@ enum class HubGameId(
 
     companion object {
         val featuredRotation: List<HubGameId> = listOf(
+            SCIENCE_CLASS_9,
+            SCIENCE_CLASS_8,
+            PERIODIC_TABLE_MASTER,
+            VOCABULARY_MASTER,
             PUZZLE_2048,
             CUBE_MASTER,
-            SQUARE_MASTER,
             SCIENCE_MASTER,
         )
 
@@ -279,7 +334,11 @@ object HubMetricsCalculator {
         val fromLudo = ((summary.ludoLevel - 1).coerceAtLeast(0) * 80)
         val fromSquare = (summary.squareMasterLearnedCount * 12) + (summary.squareMasterBestScore / 10)
         val fromCube = summary.cubeMasterXp + (summary.cubeMasterLearnedCount * 10)
-        return (persisted.hubXp + from2048 + fromBrick + fromArrow + fromNinja + fromScience + fromMath + fromLudo + fromSquare + fromCube)
+        val fromVocab = (summary.vocabCompletedLevels * 45) + (summary.vocabAttempted * 2)
+        val fromPeriodic = (summary.periodicRevisedCount * 10) + (summary.periodicQuizBestScore * 2)
+        val fromScienceClass8 = (summary.scienceClass8CompletedLevels * 35) + (summary.scienceClass8TotalScore / 15)
+        val fromScienceClass9 = (summary.scienceClass9CompletedChapters * 50) + (summary.scienceClass9TotalScore / 15)
+        return (persisted.hubXp + from2048 + fromBrick + fromArrow + fromNinja + fromScience + fromMath + fromLudo + fromSquare + fromCube + fromVocab + fromPeriodic + fromScienceClass8 + fromScienceClass9)
             .coerceAtLeast(0)
     }
 
@@ -297,10 +356,58 @@ object HubMetricsCalculator {
     ): HubGameCardModel {
         val isFav = id.name in favorites
         return when (id) {
+            HubGameId.SCIENCE_CLASS_9 -> {
+                val pct = ((summary.scienceClass9CompletedChapters * 100) / 15).coerceIn(0, 100)
+                val stat = if (summary.scienceClass9CompletedChapters > 0) "${summary.scienceClass9CompletedChapters}/15 Chapters" else "12+3 NCERT Ch"
+                HubGameCardModel(
+                    id = id,
+                    progressPercent = pct,
+                    statSummary = stat,
+                    levelBadge = "15 Ch",
+                    isFavorite = isFav,
+                    ctaLabel = "OPEN BOOK",
+                )
+            }
+            HubGameId.SCIENCE_CLASS_8 -> {
+                val pct = ((summary.scienceClass8CompletedLevels * 100) / 72).coerceIn(0, 100)
+                val stat = if (summary.scienceClass8CompletedLevels > 0) "${summary.scienceClass8CompletedLevels}/72 Levels" else "1,440 Hindi Qs"
+                HubGameCardModel(
+                    id = id,
+                    progressPercent = pct,
+                    statSummary = stat,
+                    levelBadge = "24 Ch",
+                    isFavorite = isFav,
+                    ctaLabel = "START",
+                )
+            }
+            HubGameId.PERIODIC_TABLE_MASTER -> {
+                val pct = ((summary.periodicRevisedCount * 100) / 118).coerceIn(0, 100)
+                val stat = if (summary.periodicRevisedCount > 0) "${summary.periodicRevisedCount}/118 Revised" else "118 Elements"
+                HubGameCardModel(
+                    id = id,
+                    progressPercent = pct,
+                    statSummary = stat,
+                    levelBadge = "118 Elem",
+                    isFavorite = isFav,
+                    ctaLabel = "EXPLORE",
+                )
+            }
             HubGameId.PUZZLE_2048 -> {
                 val pct = (((summary.puzzle2048UnlockedLevel - 1).coerceAtLeast(0) * 100) / 100).coerceIn(0, 100)
                 val stat = if (summary.puzzle2048BestScore > 0) "Best ${summary.puzzle2048BestScore}" else "Lv. ${summary.puzzle2048UnlockedLevel}/100"
                 HubGameCardModel(id, pct, stat, "Lv. ${summary.puzzle2048UnlockedLevel}-100", isFav)
+            }
+            HubGameId.VOCABULARY_MASTER -> {
+                val pct = ((summary.vocabCompletedLevels * 100) / 20).coerceIn(0, 100)
+                val stat = if (summary.vocabCompletedLevels > 0) "${summary.vocabCompletedLevels}/20 Levels" else "500 Words"
+                HubGameCardModel(
+                    id = id,
+                    progressPercent = pct,
+                    statSummary = stat,
+                    levelBadge = "Lv. ${summary.vocabCompletedLevels.coerceAtLeast(1)}/20",
+                    isFavorite = isFav,
+                    ctaLabel = "PLAY NOW",
+                )
             }
             HubGameId.CUBE_MASTER -> {
                 val pct = summary.cubeMasterLearnedCount.coerceIn(0, 100)

@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/img_hologrid_icon_1795932505975"
+        android:drawable="@drawable/img_game_zone_logo"
         android:gravity="center" />
 </layer-list>

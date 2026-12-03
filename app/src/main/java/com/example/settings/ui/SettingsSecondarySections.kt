@@ -3,6 +3,7 @@ package com.example.settings.ui
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -12,6 +13,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.defaultMinSize
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -57,12 +59,15 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.R
 import com.example.settings.model.StorageStats
 import com.example.settings.model.UpdateCenterState
 import com.example.settings.model.UpdateStatus
@@ -460,11 +465,20 @@ internal fun AboutGameZoneSectionContent(
         Box(
             contentAlignment = Alignment.Center,
             modifier = Modifier
-                .size(56.dp)
-                .clip(RoundedCornerShape(16.dp))
-                .background(Brush.linearGradient(listOf(palette.accent, palette.accentSecondary))),
+                .size(84.dp)
+                .clip(RoundedCornerShape(22.dp))
+                .border(
+                    width = 1.8.dp,
+                    brush = Brush.linearGradient(listOf(palette.accent, palette.accentSecondary)),
+                    shape = RoundedCornerShape(22.dp),
+                ),
         ) {
-            Icon(Icons.Filled.SportsEsports, contentDescription = "GAME ZONE Logo", tint = Color.White, modifier = Modifier.size(32.dp))
+            Image(
+                painter = painterResource(id = R.drawable.img_game_zone_logo),
+                contentDescription = "GAME ZONE Official Logo",
+                contentScale = ContentScale.Crop,
+                modifier = Modifier.fillMaxSize(),
+            )
         }
         Text(
             text = "GAME ZONE",

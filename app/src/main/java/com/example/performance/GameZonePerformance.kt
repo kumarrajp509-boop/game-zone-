@@ -187,6 +187,21 @@ data class HubSummarySnapshot(
     val cubeMasterBestScore: Int = 0,
     val cubeMasterXp: Int = 0,
     val cubeMasterUnlockedTier: Int = 0,
+    val vocabAttempted: Int = 0,
+    val vocabBestAccuracy: Int = 0,
+    val vocabCompletedLevels: Int = 0,
+    val vocabBestScore: Int = 0,
+    val periodicRevisedCount: Int = 0,
+    val periodicQuizBestScore: Int = 0,
+    val periodicQuizBestAccuracy: Int = 0,
+    val scienceClass8Attempted: Int = 0,
+    val scienceClass8CompletedLevels: Int = 0,
+    val scienceClass8BestAccuracy: Int = 0,
+    val scienceClass8TotalScore: Int = 0,
+    val scienceClass9CompletedChapters: Int = 0,
+    val scienceClass9Attempted: Int = 0,
+    val scienceClass9BestAccuracy: Int = 0,
+    val scienceClass9TotalScore: Int = 0,
 )
 
 class PerformanceViewModel(application: Application) : AndroidViewModel(application) {
@@ -282,9 +297,10 @@ class PerformanceViewModel(application: Application) : AndroidViewModel(applicat
 
         // 3. Mind Ninja summary
         runCatching {
-            val f = File(dir, "mind_ninja_progress_v1.json")
-            if (f.exists()) {
-                val p = JSONObject(f.readText()).optJSONObject("profile")
+            val f = File(dir, "mind_ninja_profile_v1.json")
+            val raw = AtomicFileStorage.readTextSafely(f)
+            if (raw != null) {
+                val p = JSONObject(raw).optJSONObject("profile")
                 if (p != null) {
                     val played = p.optJSONArray("playedActivityIds")?.length() ?: 0
                     val xp = p.optInt("xp", 0)
@@ -300,12 +316,15 @@ class PerformanceViewModel(application: Application) : AndroidViewModel(applicat
 
         // 4. Math Master summary
         runCatching {
-            val f = File(dir, "math_master_save_v1.json")
-            if (f.exists()) {
-                val p = JSONObject(f.readText()).optJSONObject("profile")
+            val f = File(dir, "math_master_profile_v1.json")
+            val raw = AtomicFileStorage.readTextSafely(f)
+            if (raw != null) {
+                val p = JSONObject(raw).optJSONObject("profile")
                 if (p != null) {
+                    val xp = p.optInt("xp", 0).coerceAtLeast(0)
+                    val derivedLevel = (xp / 250) + 1
                     summary = summary.copy(
-                        mathLevel = p.optInt("level", 1).coerceAtLeast(1),
+                        mathLevel = derivedLevel.coerceAtLeast(1),
                         mathBestScore = p.optInt("highestScore", 0),
                     )
                 }
@@ -314,14 +333,17 @@ class PerformanceViewModel(application: Application) : AndroidViewModel(applicat
 
         // 5. Ludo summary
         runCatching {
-            val f = File(dir, "ludo_save_v1.json")
-            if (f.exists()) {
-                val root = JSONObject(f.readText())
+            val f = File(dir, "game_ka_khajana_ludo_v1.json")
+            val raw = AtomicFileStorage.readTextSafely(f)
+            if (raw != null) {
+                val root = JSONObject(raw)
                 val p = root.optJSONObject("profile")
                 if (p != null) {
+                    val xp = p.optInt("xp", 0).coerceAtLeast(0)
+                    val derivedLevel = (xp / 200) + 1
                     summary = summary.copy(
-                        ludoPlayerName = p.optString("name", "").trim(),
-                        ludoLevel = p.optInt("level", 1).coerceAtLeast(1),
+                        ludoPlayerName = p.optString("playerName", "").trim(),
+                        ludoLevel = derivedLevel.coerceAtLeast(1),
                         ludoCoins = p.optInt("coins", 500),
                         ludoAvatarIndex = p.optInt("avatarIndex", 0),
                         hasSavedLudoMatch = root.has("savedMatch") && !root.isNull("savedMatch"),
@@ -397,13 +419,70 @@ class PerformanceViewModel(application: Application) : AndroidViewModel(applicat
             }
         }
 
+        // 10. Vocabulary Master summary
+        runCatching {
+            val f = File(dir, "vocab_master_progress_v1.json")
+            if (f.exists()) {
+                val root = JSONObject(f.readText())
+                summary = summary.copy(
+                    vocabAttempted = root.optInt("totalAttempted", 0).coerceAtLeast(0),
+                    vocabBestAccuracy = root.optInt("bestAccuracy", 0).coerceIn(0, 100),
+                    vocabCompletedLevels = root.optJSONObject("completedLevelScores")?.length() ?: 0,
+                    vocabBestScore = root.optInt("bestScore", 0).coerceAtLeast(0),
+                )
+            }
+        }
+
+        // 11. Periodic Table Master summary
+        runCatching {
+            val f = File(dir, "periodic_table_progress_v1.json")
+            if (f.exists()) {
+                val root = JSONObject(f.readText())
+                summary = summary.copy(
+                    periodicRevisedCount = (root.optJSONArray("revisedElements")?.length() ?: 0).coerceIn(0, 118),
+                    periodicQuizBestScore = root.optInt("quizBestScore", 0).coerceAtLeast(0),
+                    periodicQuizBestAccuracy = root.optInt("quizBestAccuracy", 0).coerceIn(0, 100),
+                )
+            }
+        }
+
+        // 12. Science Master – Class 8 summary
+        runCatching {
+            val f = File(dir, "science_class8_progress_v1.json")
+            val raw = AtomicFileStorage.readTextSafely(f)
+            if (raw != null) {
+                val root = JSONObject(raw)
+                summary = summary.copy(
+                    scienceClass8Attempted = root.optInt("totalAttempted", 0).coerceAtLeast(0),
+                    scienceClass8CompletedLevels = root.optInt("completedLevels", 0).coerceIn(0, 72),
+                    scienceClass8BestAccuracy = root.optInt("bestAccuracy", 0).coerceIn(0, 100),
+                    scienceClass8TotalScore = root.optInt("totalScore", 0).coerceAtLeast(0),
+                )
+            }
+        }
+
+        // 13. Science – Class 9 Digital Textbook summary
+        runCatching {
+            val f = File(dir, "science_class9_progress_v1.json")
+            val raw = AtomicFileStorage.readTextSafely(f)
+            if (raw != null) {
+                val root = JSONObject(raw)
+                summary = summary.copy(
+                    scienceClass9CompletedChapters = (root.optJSONArray("completedChapterIds")?.length() ?: 0).coerceIn(0, 15),
+                    scienceClass9Attempted = root.optInt("totalAttempted", 0).coerceAtLeast(0),
+                    scienceClass9BestAccuracy = root.optInt("bestAccuracy", 0).coerceIn(0, 100),
+                    scienceClass9TotalScore = root.optInt("totalScore", 0).coerceAtLeast(0),
+                )
+            }
+        }
+
         _hubSummary.update { summary }
     }
 
     private fun loadPersistedSettings(): PerformanceSettings? {
-        if (!settingsFile.exists()) return null
+        val raw = AtomicFileStorage.readTextSafely(settingsFile) ?: return null
         return runCatching {
-            val obj = JSONObject(settingsFile.readText())
+            val obj = JSONObject(raw)
             val qName = obj.optString("graphicsQuality", deviceProfile.recommendedQuality.name)
             val quality = GraphicsQuality.entries.firstOrNull { it.name == qName } ?: deviceProfile.recommendedQuality
             PerformanceSettings(
@@ -426,7 +505,7 @@ class PerformanceViewModel(application: Application) : AndroidViewModel(applicat
                 .put("vibrationEnabled", s.vibrationEnabled)
                 .put("reduceAnimations", s.reduceAnimations)
                 .put("userCustomized", s.userCustomized)
-            settingsFile.writeText(obj.toString())
+            AtomicFileStorage.writeTextAtomically(settingsFile, obj.toString())
         }
     }
 }

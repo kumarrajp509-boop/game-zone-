@@ -1,6 +1,13 @@
 package com.example.ui
 
 import android.os.SystemClock
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
@@ -9,7 +16,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
 import androidx.lifecycle.Lifecycle
@@ -67,10 +76,24 @@ import com.example.settings.model.LocalAppSettings
 import com.example.settings.ui.SettingsDashboardScreen
 import com.example.squaremaster.SquareMasterViewModel
 import com.example.squaremaster.ui.SquareMasterScreen
+import com.example.periodictable.PeriodicTableViewModel
+import com.example.periodictable.model.PeriodicMasterTab
+import com.example.periodictable.ui.PeriodicTableMasterScreen
+import com.example.scienceclass8.ui.ScienceClass8MasterScreen
+import com.example.scienceclass9.model.Sci9Tab
+import com.example.scienceclass9.ui.ScienceClass9BookScreen
+import com.example.vocabmaster.VocabMasterViewModel
+import com.example.vocabmaster.ui.VocabMasterDashboardScreen
+import com.example.vocabmaster.ui.VocabMasterQuizScreen
+import com.example.vocabmaster.ui.VocabMasterResultScreen
 
 enum class GameZoneDestination {
     HUB,
     SETTINGS,
+    SCIENCE_CLASS_9,
+    SCIENCE_CLASS_8,
+    PERIODIC_TABLE_MASTER,
+    VOCABULARY_MASTER,
     CUBE_MASTER,
     SQUARE_MASTER,
     SCIENCE_MASTER,
@@ -94,9 +117,13 @@ fun GameZoneRoot(
     val hubUiState by hubViewModel.uiState.collectAsStateWithLifecycle()
     val settingsUiState by settingsViewModel.uiState.collectAsStateWithLifecycle()
 
-    var destination by remember { mutableStateOf(GameZoneDestination.HUB) }
+    var destination by rememberSaveable { mutableStateOf(GameZoneDestination.HUB) }
+    var pendingPeriodicTab by remember { mutableStateOf(PeriodicMasterTab.TABLE) }
+    var pendingSci8Daily by remember { mutableStateOf(false) }
+    var pendingSci9Tab by remember { mutableStateOf(Sci9Tab.BOOK) }
     var pendingResumeLudo by remember { mutableStateOf(false) }
     var showPerformanceSheet by remember { mutableStateOf(false) }
+    var showSplash by rememberSaveable { mutableStateOf(true) }
     var lastNavTimestampMs by remember { mutableLongStateOf(0L) }
 
     val appSettings = settingsUiState.settings
@@ -176,7 +203,34 @@ fun GameZoneRoot(
         if (gameId == HubGameId.CLASSIC_LUDO) {
             pendingResumeLudo = hubSummary.hasSavedLudoMatch
         }
+        if (gameId == HubGameId.PERIODIC_TABLE_MASTER) {
+            pendingPeriodicTab = PeriodicMasterTab.TABLE
+        }
+        if (gameId == HubGameId.SCIENCE_CLASS_8) {
+            pendingSci8Daily = false
+        }
+        if (gameId == HubGameId.SCIENCE_CLASS_9) {
+            pendingSci9Tab = Sci9Tab.BOOK
+        }
         navigateTo(gameId.destination)
+    }
+
+    fun launchPeriodicDirect(tab: PeriodicMasterTab) {
+        hubViewModel.recordGameLaunch(HubGameId.PERIODIC_TABLE_MASTER)
+        pendingPeriodicTab = tab
+        navigateTo(GameZoneDestination.PERIODIC_TABLE_MASTER)
+    }
+
+    fun launchScienceClass8Direct(daily: Boolean) {
+        hubViewModel.recordGameLaunch(HubGameId.SCIENCE_CLASS_8)
+        pendingSci8Daily = daily
+        navigateTo(GameZoneDestination.SCIENCE_CLASS_8)
+    }
+
+    fun launchScienceClass9Direct(tab: Sci9Tab) {
+        hubViewModel.recordGameLaunch(HubGameId.SCIENCE_CLASS_9)
+        pendingSci9Tab = tab
+        navigateTo(GameZoneDestination.SCIENCE_CLASS_9)
     }
 
     CompositionLocalProvider(
@@ -184,169 +238,347 @@ fun GameZoneRoot(
         LocalAppSettings provides appSettings,
         LocalDensity provides scaledDensity,
     ) {
-        when (destination) {
-            GameZoneDestination.HUB -> {
-                GameZoneDashboardHost(
-                    hubState = hubUiState,
-                    summary = hubSummary,
-                    perfSettings = perfSettings,
-                    onSelectTab = hubViewModel::selectTab,
-                    onSelectCategory = hubViewModel::selectCategory,
-                    onSelectSort = hubViewModel::selectSort,
-                    onUpdateSearch = hubViewModel::updateSearchQuery,
-                    onToggleFavorite = hubViewModel::toggleFavorite,
-                    onLaunchGame = ::launchHubGame,
-                    onClaimDailyReward = hubViewModel::claimDailyLoginReward,
-                    onClaimMission = hubViewModel::claimDailyMission,
-                    onClaimAchievement = { achId -> hubViewModel.claimAchievement(achId, hubSummary) },
-                    onUpdateProfile = { name, avatarIdx ->
-                        hubViewModel.updateProfile(name, avatarIdx)
-                        val cur = settingsUiState.settings.profile
-                        settingsViewModel.saveProfileChanges(
-                            fullName = name,
-                            username = cur.username,
-                            dobYear = cur.dobYear,
-                            dobMonth = cur.dobMonth,
-                            dobDay = cur.dobDay,
-                            gender = cur.gender,
-                            bio = cur.bio,
-                            avatarIndex = avatarIdx,
-                        )
-                    },
-                    onDismissRewardToast = hubViewModel::clearRewardToast,
-                    onOpenPerformanceSettings = { showPerformanceSheet = true },
-                    onOpenFullSettings = { navigateTo(GameZoneDestination.SETTINGS) },
-                    customPhotoPath = appSettings.profile.customPhotoPath,
-                    photoVersion = appSettings.profile.photoVersion,
-                )
+        Box(modifier = Modifier.fillMaxSize()) {
+            AnimatedContent(
+                targetState = destination,
+                transitionSpec = {
+                    if (perfSettings.reduceAnimations) {
+                        fadeIn(tween(0)) togetherWith fadeOut(tween(0))
+                    } else {
+                        fadeIn(tween(180)) togetherWith fadeOut(tween(140))
+                    }
+                },
+                label = "gameZoneRootTransition",
+                modifier = Modifier.fillMaxSize(),
+            ) { currentDestination ->
+            when (currentDestination) {
+                GameZoneDestination.HUB -> {
+                    GameZoneDashboardHost(
+                        hubState = hubUiState,
+                        summary = hubSummary,
+                        perfSettings = perfSettings,
+                        onSelectTab = hubViewModel::selectTab,
+                        onSelectCategory = hubViewModel::selectCategory,
+                        onSelectSort = hubViewModel::selectSort,
+                        onUpdateSearch = hubViewModel::updateSearchQuery,
+                        onToggleFavorite = hubViewModel::toggleFavorite,
+                        onLaunchGame = ::launchHubGame,
+                        onClaimDailyReward = hubViewModel::claimDailyLoginReward,
+                        onClaimMission = hubViewModel::claimDailyMission,
+                        onClaimAchievement = { achId -> hubViewModel.claimAchievement(achId, hubSummary) },
+                        onUpdateProfile = { name, avatarIdx ->
+                            hubViewModel.updateProfile(name, avatarIdx)
+                            val cur = settingsUiState.settings.profile
+                            settingsViewModel.saveProfileChanges(
+                                fullName = name,
+                                username = cur.username,
+                                dobYear = cur.dobYear,
+                                dobMonth = cur.dobMonth,
+                                dobDay = cur.dobDay,
+                                gender = cur.gender,
+                                bio = cur.bio,
+                                avatarIndex = avatarIdx,
+                            )
+                        },
+                        onDismissRewardToast = hubViewModel::clearRewardToast,
+                        onOpenPerformanceSettings = { showPerformanceSheet = true },
+                        onOpenFullSettings = { navigateTo(GameZoneDestination.SETTINGS) },
+                        onExplorePeriodicTable = { launchPeriodicDirect(PeriodicMasterTab.TABLE) },
+                        onPlayChemistryQuiz = { launchPeriodicDirect(PeriodicMasterTab.QUIZ) },
+                        onOpenScienceClass8 = { launchScienceClass8Direct(false) },
+                        onOpenScienceClass8Daily = { launchScienceClass8Direct(true) },
+                        onOpenScienceClass9Book = { launchScienceClass9Direct(Sci9Tab.BOOK) },
+                        onOpenScienceClass9Report = { launchScienceClass9Direct(Sci9Tab.REPORT) },
+                        customPhotoPath = appSettings.profile.customPhotoPath,
+                        photoVersion = appSettings.profile.photoVersion,
+                    )
+                }
+
+                GameZoneDestination.SETTINGS -> {
+                    SettingsDashboardScreen(
+                        uiState = settingsUiState,
+                        playerLevel = playerLevel,
+                        totalXp = totalXp,
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                        onOpenPerformanceSettings = { showPerformanceSheet = true },
+                        onSaveProfile = { fullName, username, y, m, d, gender, bio, avatarIdx ->
+                            settingsViewModel.saveProfileChanges(fullName, username, y, m, d, gender, bio, avatarIdx)
+                            hubViewModel.updateProfile(fullName, avatarIdx)
+                        },
+                        onDecodePhoto = settingsViewModel::decodePhotoForCropping,
+                        onCreateCameraFile = settingsViewModel::createCameraCaptureFile,
+                        onSaveCroppedPhoto = settingsViewModel::saveCroppedPhoto,
+                        onSelectAvatar = { idx ->
+                            settingsViewModel.selectProfileAvatar(idx)
+                            hubViewModel.updateProfile(settingsUiState.settings.profile.fullName, idx)
+                        },
+                        onRemovePhoto = settingsViewModel::removeProfilePhoto,
+                        onEnablePin = settingsViewModel::enablePrivacyPin,
+                        onDisablePin = settingsViewModel::disablePrivacyPin,
+                        onLogout = settingsViewModel::performSecureLogout,
+                        onResumeSession = settingsViewModel::resumeLocalSession,
+                        onDeleteAccount = {
+                            settingsViewModel.deleteLocalAccountProfile()
+                            hubViewModel.updateProfile("Gamer", 0)
+                        },
+                        onSetThemeMode = settingsViewModel::setThemeMode,
+                        onSetAccentColor = settingsViewModel::setAccentColor,
+                        onSetFontSize = settingsViewModel::setFontSize,
+                        onSetLanguage = settingsViewModel::setLanguage,
+                        onSetAnimations = settingsViewModel::setAnimationsEnabled,
+                        onSetSoundEffects = settingsViewModel::setSoundEffectsEnabled,
+                        onSetHaptics = settingsViewModel::setHapticFeedbackEnabled,
+                        onSetDefaultDifficulty = settingsViewModel::setDefaultDifficulty,
+                        onSetDefaultQuizTimer = settingsViewModel::setDefaultQuizTimer,
+                        onSetSoundVolume = settingsViewModel::setSoundVolume,
+                        onSetMusicVolume = settingsViewModel::setMusicVolume,
+                        onSetAutoSave = settingsViewModel::setAutoSaveProgress,
+                        onSetGameNotifications = settingsViewModel::setGameNotifications,
+                        onResetGameSettings = settingsViewModel::resetGameSettingsOnly,
+                        onUpdateNotificationPrefs = settingsViewModel::updateNotificationPrefs,
+                        onSaveUpdateServerUrl = settingsViewModel::saveUpdateServerUrl,
+                        onCheckForUpdates = settingsViewModel::checkForUpdates,
+                        onDownloadUpdate = settingsViewModel::downloadAvailableUpdate,
+                        onInstallUpdate = settingsViewModel::installVerifiedUpdate,
+                        onOpenPlayStore = settingsViewModel::openPlayStoreForUpdates,
+                        onRefreshStorage = settingsViewModel::refreshStorageStats,
+                        onClearCache = settingsViewModel::clearCacheSafely,
+                        onBuildDataExportSummary = settingsViewModel::buildExportableDataSummary,
+                        onShowToast = settingsViewModel::showToast,
+                        onClearToast = settingsViewModel::clearToast,
+                    )
+                }
+
+                GameZoneDestination.SCIENCE_CLASS_9 -> {
+                    ScienceClass9BookScreen(
+                        initialTab = pendingSci9Tab,
+                        onBackToHub = {
+                            pendingSci9Tab = Sci9Tab.BOOK
+                            navigateTo(GameZoneDestination.HUB)
+                        },
+                    )
+                }
+
+                GameZoneDestination.SCIENCE_CLASS_8 -> {
+                    ScienceClass8MasterScreen(
+                        startInDailyChallenge = pendingSci8Daily,
+                        onBackToHub = {
+                            pendingSci8Daily = false
+                            navigateTo(GameZoneDestination.HUB)
+                        },
+                    )
+                }
+
+                GameZoneDestination.PERIODIC_TABLE_MASTER -> {
+                    PeriodicTableMasterDestination(
+                        initialTab = pendingPeriodicTab,
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.VOCABULARY_MASTER -> {
+                    VocabMasterDestination(
+                        playerName = appSettings.profile.fullName.ifBlank { hubUiState.persisted.playerName },
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.CUBE_MASTER -> {
+                    CubeMasterDestination(
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.SQUARE_MASTER -> {
+                    SquareMasterDestination(
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.SCIENCE_MASTER -> {
+                    ScienceMasterDestination(
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.PUZZLE_2048 -> {
+                    Puzzle2048Destination(
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.BRICK_BLAST -> {
+                    BrickBlastDestination(
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.ARROW_PUZZLE -> {
+                    ArrowPuzzleDestination(
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.MIND_NINJA -> {
+                    MindNinjaDestination(
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.MATH_MASTER -> {
+                    MathMasterDestination(
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.CLASSIC_LUDO -> {
+                    ClassicLudoDestination(
+                        autoResumeSaved = pendingResumeLudo,
+                        onConsumedAutoResume = { pendingResumeLudo = false },
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+
+                GameZoneDestination.HOLO_TIC_TAC_TOE -> {
+                    HoloTicTacToeScreen(
+                        onBackToHub = { navigateTo(GameZoneDestination.HUB) },
+                    )
+                }
+            }
             }
 
-            GameZoneDestination.SETTINGS -> {
-                SettingsDashboardScreen(
-                    uiState = settingsUiState,
-                    playerLevel = playerLevel,
-                    totalXp = totalXp,
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                    onOpenPerformanceSettings = { showPerformanceSheet = true },
-                    onSaveProfile = { fullName, username, y, m, d, gender, bio, avatarIdx ->
-                        settingsViewModel.saveProfileChanges(fullName, username, y, m, d, gender, bio, avatarIdx)
-                        hubViewModel.updateProfile(fullName, avatarIdx)
-                    },
-                    onDecodePhoto = settingsViewModel::decodePhotoForCropping,
-                    onCreateCameraFile = settingsViewModel::createCameraCaptureFile,
-                    onSaveCroppedPhoto = settingsViewModel::saveCroppedPhoto,
-                    onSelectAvatar = { idx ->
-                        settingsViewModel.selectProfileAvatar(idx)
-                        hubViewModel.updateProfile(settingsUiState.settings.profile.fullName, idx)
-                    },
-                    onRemovePhoto = settingsViewModel::removeProfilePhoto,
-                    onEnablePin = settingsViewModel::enablePrivacyPin,
-                    onDisablePin = settingsViewModel::disablePrivacyPin,
-                    onLogout = settingsViewModel::performSecureLogout,
-                    onResumeSession = settingsViewModel::resumeLocalSession,
-                    onDeleteAccount = {
-                        settingsViewModel.deleteLocalAccountProfile()
-                        hubViewModel.updateProfile("Gamer", 0)
-                    },
-                    onSetThemeMode = settingsViewModel::setThemeMode,
-                    onSetAccentColor = settingsViewModel::setAccentColor,
-                    onSetFontSize = settingsViewModel::setFontSize,
-                    onSetLanguage = settingsViewModel::setLanguage,
-                    onSetAnimations = settingsViewModel::setAnimationsEnabled,
-                    onSetSoundEffects = settingsViewModel::setSoundEffectsEnabled,
-                    onSetHaptics = settingsViewModel::setHapticFeedbackEnabled,
-                    onSetDefaultDifficulty = settingsViewModel::setDefaultDifficulty,
-                    onSetDefaultQuizTimer = settingsViewModel::setDefaultQuizTimer,
-                    onSetSoundVolume = settingsViewModel::setSoundVolume,
-                    onSetMusicVolume = settingsViewModel::setMusicVolume,
-                    onSetAutoSave = settingsViewModel::setAutoSaveProgress,
-                    onSetGameNotifications = settingsViewModel::setGameNotifications,
-                    onResetGameSettings = settingsViewModel::resetGameSettingsOnly,
-                    onUpdateNotificationPrefs = settingsViewModel::updateNotificationPrefs,
-                    onSaveUpdateServerUrl = settingsViewModel::saveUpdateServerUrl,
-                    onCheckForUpdates = settingsViewModel::checkForUpdates,
-                    onDownloadUpdate = settingsViewModel::downloadAvailableUpdate,
-                    onInstallUpdate = settingsViewModel::installVerifiedUpdate,
-                    onOpenPlayStore = settingsViewModel::openPlayStoreForUpdates,
-                    onRefreshStorage = settingsViewModel::refreshStorageStats,
-                    onClearCache = settingsViewModel::clearCacheSafely,
-                    onBuildDataExportSummary = settingsViewModel::buildExportableDataSummary,
-                    onShowToast = settingsViewModel::showToast,
-                    onClearToast = settingsViewModel::clearToast,
-                )
-            }
+            PerformanceSettingsSheet(
+                visible = showPerformanceSheet,
+                settings = perfSettings,
+                deviceProfile = performanceViewModel.deviceProfile,
+                onDismiss = { showPerformanceSheet = false },
+                onUpdateSettings = performanceViewModel::updateSettings,
+                onApplyRecommended = performanceViewModel::applyRecommendedDefaults,
+            )
 
-            GameZoneDestination.CUBE_MASTER -> {
-                CubeMasterDestination(
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
+            GameZoneSplashOverlay(
+                visible = showSplash,
+                onFinished = { showSplash = false },
+            )
+        }
+    }
+}
 
-            GameZoneDestination.SQUARE_MASTER -> {
-                SquareMasterDestination(
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
+@Composable
+private fun PeriodicTableMasterDestination(
+    initialTab: PeriodicMasterTab,
+    onBackToHub: () -> Unit,
+    periodicViewModel: PeriodicTableViewModel = viewModel(),
+) {
+    val uiState by periodicViewModel.uiState.collectAsStateWithLifecycle()
 
-            GameZoneDestination.SCIENCE_MASTER -> {
-                ScienceMasterDestination(
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
+    LaunchedEffect(initialTab) {
+        periodicViewModel.openTab(initialTab)
+    }
 
-            GameZoneDestination.PUZZLE_2048 -> {
-                Puzzle2048Destination(
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
+    PauseOnBackgroundEffect(onBackground = periodicViewModel::pauseOnBackground)
 
-            GameZoneDestination.BRICK_BLAST -> {
-                BrickBlastDestination(
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
+    PeriodicTableMasterScreen(
+        uiState = uiState,
+        onBackToHub = onBackToHub,
+        onSelectTab = periodicViewModel::openTab,
+        onSelectCategory = periodicViewModel::selectCategory,
+        onSelectPropertyFilter = periodicViewModel::selectPropertyFilter,
+        onUpdateSearch = periodicViewModel::updateSearchQuery,
+        onToggleGridOrList = periodicViewModel::toggleGridOrListMode,
+        onAdjustZoom = periodicViewModel::adjustTableZoom,
+        onResetZoom = periodicViewModel::resetTableZoom,
+        onSelectSpotlight = periodicViewModel::selectSpotlightElement,
+        onOpenDetail = periodicViewModel::openElementDetail,
+        onCloseDetail = periodicViewModel::closeElementDetail,
+        onStepDetail = periodicViewModel::stepDetailElement,
+        onCompareElement = periodicViewModel::openCompareWithElement,
+        onSetCompareElements = periodicViewModel::setCompareElements,
+        onSwapCompare = periodicViewModel::swapCompareElements,
+        onToggleFavorite = periodicViewModel::toggleFavorite,
+        onToggleRevised = periodicViewModel::toggleRevised,
+        onToggleDarkMode = periodicViewModel::toggleDarkMode,
+        onCycleLanguage = periodicViewModel::cycleLanguage,
+        onFlipRevisionCard = periodicViewModel::flipRevisionCard,
+        onStepRevisionCard = periodicViewModel::stepRevisionCard,
+        onToggleRevisionFavorites = periodicViewModel::toggleRevisionFavoritesOnly,
+        onSelectQuizDifficulty = periodicViewModel::selectQuizDifficulty,
+        onSelectQuizTopic = periodicViewModel::selectQuizTopic,
+        onStartQuiz = { periodicViewModel.startQuiz() },
+        onStartDailyChallenge = periodicViewModel::startDailyChallenge,
+        onSelectQuizOption = periodicViewModel::selectQuizOption,
+        onNextQuizQuestion = periodicViewModel::nextQuizQuestion,
+        onToggleQuizPause = periodicViewModel::toggleQuizPause,
+        onToggleWrongReview = periodicViewModel::toggleWrongAnswerReview,
+        onRetryQuiz = periodicViewModel::retryLastQuiz,
+        onExitQuiz = periodicViewModel::exitActiveQuiz,
+        onClearToast = periodicViewModel::clearToast,
+    )
+}
 
-            GameZoneDestination.ARROW_PUZZLE -> {
-                ArrowPuzzleDestination(
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
+@Composable
+private fun VocabMasterDestination(
+    playerName: String,
+    onBackToHub: () -> Unit,
+    vocabViewModel: VocabMasterViewModel = viewModel(),
+) {
+    val uiState by vocabViewModel.uiState.collectAsStateWithLifecycle()
 
-            GameZoneDestination.MIND_NINJA -> {
-                MindNinjaDestination(
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
+    PauseOnBackgroundEffect(onBackground = vocabViewModel::pauseOnBackground)
 
-            GameZoneDestination.MATH_MASTER -> {
-                MathMasterDestination(
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
-
-            GameZoneDestination.CLASSIC_LUDO -> {
-                ClassicLudoDestination(
-                    autoResumeSaved = pendingResumeLudo,
-                    onConsumedAutoResume = { pendingResumeLudo = false },
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
-
-            GameZoneDestination.HOLO_TIC_TAC_TOE -> {
-                HoloTicTacToeScreen(
-                    onBackToHub = { navigateTo(GameZoneDestination.HUB) },
-                )
-            }
+    val activeSession = uiState.activeSession
+    when {
+        activeSession == null -> {
+            VocabMasterDashboardScreen(
+                uiState = uiState,
+                playerName = playerName,
+                onBackToHub = onBackToHub,
+                onSelectTab = vocabViewModel::selectTab,
+                onToggleDarkMode = vocabViewModel::toggleDarkMode,
+                onStartLevel = vocabViewModel::startLevelQuiz,
+                onStartRandom = { timed -> vocabViewModel.startRandomQuiz(timed = timed) },
+                onStartDailyChallenge = vocabViewModel::startDailyChallenge,
+                onStartDifficulty = vocabViewModel::startDifficultyQuiz,
+                onStartTopic = vocabViewModel::startTopicQuiz,
+                onStartSscExam = vocabViewModel::startSscExamMode,
+                onStartRetryWrong = { vocabViewModel.startRetryWrongQuestions() },
+                onUpdateSearch = vocabViewModel::updateSearchQuery,
+                onSelectLearnFilter = vocabViewModel::selectLearnFilter,
+                onSpeakWord = vocabViewModel::speakWord,
+                onToggleBookmark = vocabViewModel::toggleBookmark,
+                onToggleSaveWord = vocabViewModel::toggleSaveToMyVocab,
+                onImportJsonUri = vocabViewModel::importJsonFile,
+                onDeleteImportedPack = vocabViewModel::deleteImportedPack,
+                onClearToast = vocabViewModel::clearToast,
+            )
         }
 
-        PerformanceSettingsSheet(
-            visible = showPerformanceSheet,
-            settings = perfSettings,
-            deviceProfile = performanceViewModel.deviceProfile,
-            onDismiss = { showPerformanceSheet = false },
-            onUpdateSettings = performanceViewModel::updateSettings,
-            onApplyRecommended = performanceViewModel::applyRecommendedDefaults,
-        )
+        activeSession.isFinished -> {
+            VocabMasterResultScreen(
+                session = activeSession,
+                progress = uiState.progress,
+                onRetryQuiz = vocabViewModel::retryLastQuiz,
+                onRetryWrongQuestions = { wrongList -> vocabViewModel.startRetryWrongQuestions(wrongList) },
+                onToggleReviewWrong = vocabViewModel::toggleReviewWrongAnswers,
+                onSpeakWord = vocabViewModel::speakWord,
+                onBackToVocabHome = vocabViewModel::exitActiveSession,
+            )
+        }
+
+        else -> {
+            VocabMasterQuizScreen(
+                session = activeSession,
+                progress = uiState.progress,
+                onSelectOption = vocabViewModel::selectAnswerOption,
+                onNextQuestion = vocabViewModel::nextQuestion,
+                onPreviousQuestion = vocabViewModel::previousQuestion,
+                onTogglePause = vocabViewModel::togglePause,
+                onSpeakWord = vocabViewModel::speakWord,
+                onToggleBookmark = vocabViewModel::toggleBookmark,
+                onToggleSaveWord = vocabViewModel::toggleSaveToMyVocab,
+                onExitQuiz = vocabViewModel::exitActiveSession,
+            )
+        }
     }
 }
 

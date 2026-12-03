@@ -90,7 +90,11 @@ import com.example.cubemaster.ui.CubeMasterHubHeroArt
 import com.example.puzzle2048.ui.Puzzle2048HubHeroArt
 import com.example.sciencemaster.ui.ScienceHubHeroArt
 import com.example.settings.ui.ProfileAvatarView
+import com.example.periodictable.ui.PeriodicMasterHubHeroArt
+import com.example.scienceclass8.ui.ScienceClass8HubHeroArt
+import com.example.scienceclass9.ui.ScienceClass9HubHeroArt
 import com.example.squaremaster.ui.SquareMasterHubHeroArt
+import com.example.vocabmaster.ui.VocabMasterHubHeroArt
 import kotlinx.coroutines.delay
 import kotlin.math.cos
 import kotlin.math.sin
@@ -119,7 +123,11 @@ fun GameThumbnailArt(
     modifier: Modifier = Modifier,
 ) {
     when (gameId) {
+        HubGameId.SCIENCE_CLASS_9 -> ScienceClass9HubHeroArt(modifier = modifier)
+        HubGameId.SCIENCE_CLASS_8 -> ScienceClass8HubHeroArt(modifier = modifier)
+        HubGameId.PERIODIC_TABLE_MASTER -> PeriodicMasterHubHeroArt(modifier = modifier)
         HubGameId.PUZZLE_2048 -> Puzzle2048HubHeroArt(modifier = modifier)
+        HubGameId.VOCABULARY_MASTER -> VocabMasterHubHeroArt(modifier = modifier)
         HubGameId.CUBE_MASTER -> CubeMasterHubHeroArt(modifier = modifier)
         HubGameId.SQUARE_MASTER -> SquareMasterHubHeroArt(modifier = modifier)
         HubGameId.SCIENCE_MASTER -> ScienceHubHeroArt(modifier = modifier)
@@ -200,31 +208,20 @@ fun HubTopHeader(
                 Box(
                     contentAlignment = Alignment.Center,
                     modifier = Modifier
-                        .size(46.dp)
+                        .size(48.dp)
                         .clip(RoundedCornerShape(14.dp))
-                        .background(
-                            Brush.linearGradient(
-                                listOf(Color(0xFF1A3A7A), Color(0xFF101C3F)),
-                            ),
-                        )
+                        .background(Color(0xFF040714))
                         .border(
                             width = 1.5.dp,
                             brush = Brush.linearGradient(listOf(HubPalette.Gold, HubPalette.BorderCyan)),
                             shape = RoundedCornerShape(14.dp),
                         ),
                 ) {
-                    Icon(
-                        imageVector = Icons.Filled.SportsEsports,
-                        contentDescription = "Game Zone Logo",
-                        tint = HubPalette.TextPrimary,
-                        modifier = Modifier.size(26.dp),
-                    )
-                    Text(
-                        text = "👑",
-                        fontSize = 11.sp,
-                        modifier = Modifier
-                            .align(Alignment.TopCenter)
-                            .padding(top = 1.dp),
+                    Image(
+                        painter = painterResource(id = R.drawable.img_game_zone_logo),
+                        contentDescription = "GAME ZONE Official Logo",
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.fillMaxSize(),
                     )
                 }
 
@@ -891,11 +888,35 @@ fun HubLoadingSkeleton(modifier: Modifier = Modifier) {
         label = "skeletonAlpha",
     )
     Column(
+        horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(12.dp),
         modifier = modifier
             .fillMaxWidth()
-            .padding(horizontal = 14.dp, vertical = 10.dp),
+            .padding(horizontal = 14.dp, vertical = 14.dp),
     ) {
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier = Modifier
+                .size(72.dp)
+                .clip(RoundedCornerShape(20.dp))
+                .border(
+                    width = 1.6.dp,
+                    brush = Brush.linearGradient(listOf(HubPalette.BorderCyan, HubPalette.BorderPurple)),
+                    shape = RoundedCornerShape(20.dp),
+                ),
+        ) {
+            Image(
+                painter = painterResource(id = R.drawable.img_game_zone_logo),
+                contentDescription = "Loading GAME ZONE",
+                contentScale = ContentScale.Crop,
+                modifier = Modifier.fillMaxSize(),
+            )
+        }
+        Text(
+            text = "Loading GAME ZONE • GAME KA KHAJANA",
+            style = MaterialTheme.typography.labelMedium,
+            color = HubPalette.TextSecondary,
+        )
         Box(
             modifier = Modifier
                 .fillMaxWidth()

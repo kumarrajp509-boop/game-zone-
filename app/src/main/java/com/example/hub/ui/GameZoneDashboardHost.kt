@@ -1,5 +1,6 @@
 package com.example.hub.ui
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -49,9 +50,19 @@ fun GameZoneDashboardHost(
     onDismissRewardToast: () -> Unit,
     onOpenPerformanceSettings: () -> Unit,
     onOpenFullSettings: () -> Unit = onOpenPerformanceSettings,
+    onExplorePeriodicTable: () -> Unit = { onLaunchGame(HubGameId.PERIODIC_TABLE_MASTER) },
+    onPlayChemistryQuiz: () -> Unit = { onLaunchGame(HubGameId.PERIODIC_TABLE_MASTER) },
+    onOpenScienceClass8: () -> Unit = { onLaunchGame(HubGameId.SCIENCE_CLASS_8) },
+    onOpenScienceClass8Daily: () -> Unit = { onLaunchGame(HubGameId.SCIENCE_CLASS_8) },
+    onOpenScienceClass9Book: () -> Unit = { onLaunchGame(HubGameId.SCIENCE_CLASS_9) },
+    onOpenScienceClass9Report: () -> Unit = { onLaunchGame(HubGameId.SCIENCE_CLASS_9) },
     customPhotoPath: String = "",
     photoVersion: Long = 0L,
 ) {
+    BackHandler(enabled = hubState.activeTab != HubTab.HOME) {
+        onSelectTab(HubTab.HOME)
+    }
+
     val persisted = hubState.persisted
     val effectivePlayerName = remember(persisted.playerName, summary.ludoPlayerName) {
         if (persisted.playerName != "Gamer" && persisted.playerName.isNotBlank()) {
@@ -211,6 +222,12 @@ fun GameZoneDashboardHost(
                                 onToggleFavorite = onToggleFavorite,
                                 onClaimDailyReward = onClaimDailyReward,
                                 onOpenTab = onSelectTab,
+                                onExplorePeriodicTable = onExplorePeriodicTable,
+                                onPlayChemistryQuiz = onPlayChemistryQuiz,
+                                onOpenScienceClass8 = onOpenScienceClass8,
+                                onOpenScienceClass8Daily = onOpenScienceClass8Daily,
+                                onOpenScienceClass9Book = onOpenScienceClass9Book,
+                                onOpenScienceClass9Report = onOpenScienceClass9Report,
                             )
 
                             HubTab.EXPLORE -> HubExploreTab(

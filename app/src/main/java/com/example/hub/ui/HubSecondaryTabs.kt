@@ -671,7 +671,11 @@ fun HubLeaderboardTab(
                 else -> HubPalette.TextSecondary
             }
             val detailLine = when (card.id) {
+                HubGameId.SCIENCE_CLASS_9 -> "Chapters Read: ${summary.scienceClass9CompletedChapters}/15 • Quiz Attempted: ${summary.scienceClass9Attempted} • Best Accuracy: ${summary.scienceClass9BestAccuracy}%"
+                HubGameId.SCIENCE_CLASS_8 -> "Levels: ${summary.scienceClass8CompletedLevels}/72 • Attempted: ${summary.scienceClass8Attempted} • Best Accuracy: ${summary.scienceClass8BestAccuracy}%"
+                HubGameId.PERIODIC_TABLE_MASTER -> "Revised: ${summary.periodicRevisedCount}/118 • Best Quiz Score: ${summary.periodicQuizBestScore} • Accuracy: ${summary.periodicQuizBestAccuracy}%"
                 HubGameId.PUZZLE_2048 -> "Best Score: ${summary.puzzle2048BestScore} • Highest Tile: ${summary.puzzle2048HighestTile} • Level ${summary.puzzle2048UnlockedLevel}/100"
+                HubGameId.VOCABULARY_MASTER -> "Levels: ${summary.vocabCompletedLevels}/20 • Attempted: ${summary.vocabAttempted} • Best Accuracy: ${summary.vocabBestAccuracy}%"
                 HubGameId.CUBE_MASTER -> "Learned: ${summary.cubeMasterLearnedCount}/100 • Best Score: ${summary.cubeMasterBestScore} • ${summary.cubeMasterXp} XP"
                 HubGameId.SQUARE_MASTER -> "Learned: ${summary.squareMasterLearnedCount}/100 • Best Score: ${summary.squareMasterBestScore} • Best Accuracy: ${summary.squareMasterBestAccuracy}%"
                 HubGameId.SCIENCE_MASTER -> "Score: ${summary.scienceTotalScore} • Completed: ${summary.scienceCompletedLevels}/150 Levels"

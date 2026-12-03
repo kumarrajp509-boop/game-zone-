@@ -98,6 +98,12 @@ fun HubHomeTab(
     onToggleFavorite: (HubGameId) -> Unit,
     onClaimDailyReward: () -> Unit,
     onOpenTab: (HubTab) -> Unit,
+    onExplorePeriodicTable: () -> Unit = { onLaunchGame(HubGameId.PERIODIC_TABLE_MASTER) },
+    onPlayChemistryQuiz: () -> Unit = { onLaunchGame(HubGameId.PERIODIC_TABLE_MASTER) },
+    onOpenScienceClass8: () -> Unit = { onLaunchGame(HubGameId.SCIENCE_CLASS_8) },
+    onOpenScienceClass8Daily: () -> Unit = { onLaunchGame(HubGameId.SCIENCE_CLASS_8) },
+    onOpenScienceClass9Book: () -> Unit = { onLaunchGame(HubGameId.SCIENCE_CLASS_9) },
+    onOpenScienceClass9Report: () -> Unit = { onLaunchGame(HubGameId.SCIENCE_CLASS_9) },
 ) {
     val perf = LocalPerformanceSettings.current
     val featuredList = HubGameId.featuredRotation
@@ -139,6 +145,39 @@ fun HubHomeTab(
                 currentIndex = featuredIdx,
                 onSelectIndex = { featuredIdx = it },
                 onPlay = { onLaunchGame(featuredList[featuredIdx]) },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .widthIn(max = 580.dp),
+            )
+        }
+
+        // 2AA. Dedicated SCIENCE – CLASS 9 NCERT Complete Digital Textbook Home Section
+        item(key = "home_science_class_9") {
+            ScienceClass9HomeCard(
+                onOpenBook = onOpenScienceClass9Book,
+                onOpenReport = onOpenScienceClass9Report,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .widthIn(max = 580.dp),
+            )
+        }
+
+        // 2A. Dedicated SCIENCE MASTER – CLASS 8 Home Section (सरल हिंदी NCERT विज्ञान)
+        item(key = "home_science_class_8") {
+            ScienceClass8HomeCard(
+                onOpenScienceClass8 = onOpenScienceClass8,
+                onOpenDailyChallenge = onOpenScienceClass8Daily,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .widthIn(max = 580.dp),
+            )
+        }
+
+        // 2B. Dedicated PERIODIC TABLE MASTER Home Section (Learn All 118 Elements)
+        item(key = "home_periodic_table_master") {
+            PeriodicTableMasterHomeCard(
+                onExplorePeriodicTable = onExplorePeriodicTable,
+                onPlayChemistryQuiz = onPlayChemistryQuiz,
                 modifier = Modifier
                     .fillMaxWidth()
                     .widthIn(max = 580.dp),
@@ -271,6 +310,431 @@ fun HubHomeTab(
                     .fillMaxWidth()
                     .widthIn(max = 580.dp),
             )
+        }
+    }
+}
+
+@Composable
+private fun ScienceClass9HomeCard(
+    onOpenBook: () -> Unit,
+    onOpenReport: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Surface(
+        shape = RoundedCornerShape(20.dp),
+        color = HubPalette.MidnightSurface,
+        border = BorderStroke(
+            1.5.dp,
+            Brush.horizontalGradient(listOf(Color(0xFF38BDF8), Color(0xFFF59E0B), Color(0xFF10B981))),
+        ),
+        shadowElevation = 8.dp,
+        modifier = modifier.testTag("hub_science_class_9_section"),
+    ) {
+        Column(
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .background(
+                    Brush.linearGradient(
+                        listOf(Color(0xFF0A1D3D), Color(0xFF161D46), Color(0xFF0B2B36)),
+                    ),
+                )
+                .padding(14.dp),
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Column(
+                    verticalArrangement = Arrangement.spacedBy(4.dp),
+                    modifier = Modifier.weight(1.2f),
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(8.dp))
+                                .background(Color(0xFF00C853))
+                                .padding(horizontal = 7.dp, vertical = 2.dp),
+                        ) {
+                            Text(
+                                text = "NEW • NCERT कक्षा 9",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontSize = 9.sp,
+                                    fontWeight = FontWeight.ExtraBold,
+                                ),
+                                color = Color.White,
+                            )
+                        }
+                        Text(
+                            text = "100% सत्यापित",
+                            style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.5.sp, fontWeight = FontWeight.Bold),
+                            color = Color(0xFF10B981),
+                        )
+                    }
+                    Text(
+                        text = "Science – Class 9",
+                        style = MaterialTheme.typography.titleMedium.copy(
+                            fontWeight = FontWeight.ExtraBold,
+                            letterSpacing = 0.4.sp,
+                        ),
+                        color = HubPalette.Gold,
+                    )
+                    Text(
+                        text = "NCERT कक्षा 9 संपूर्ण डिजिटल विज्ञान पुस्तक • सरल हिंदी",
+                        style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
+                        color = HubPalette.TextPrimary,
+                        maxLines = 2,
+                    )
+                    Text(
+                        text = "12 वर्तमान + 3 संग्रहीत अध्याय • 20 अनुभाग • चित्र, हल व रिपोर्ट",
+                        style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp),
+                        color = HubPalette.TextSecondary,
+                        maxLines = 2,
+                    )
+                }
+
+                Box(
+                    modifier = Modifier
+                        .size(width = 104.dp, height = 84.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .border(1.2.dp, Color(0xFF38BDF8).copy(alpha = 0.75f), RoundedCornerShape(14.dp))
+                        .clickable(onClick = onOpenBook),
+                ) {
+                    GameThumbnailArt(gameId = HubGameId.SCIENCE_CLASS_9, modifier = Modifier.fillMaxSize())
+                }
+            }
+
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier
+                        .weight(1f)
+                        .defaultMinSize(minHeight = 48.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Brush.horizontalGradient(listOf(Color(0xFF0284C7), Color(0xFF38BDF8))))
+                        .clickable(onClick = onOpenBook)
+                        .padding(horizontal = 8.dp, vertical = 8.dp)
+                        .testTag("hub_open_science_class_9_book_btn"),
+                ) {
+                    Text(
+                        text = "डिजिटल पुस्तक खोलें",
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold, fontSize = 11.sp),
+                        color = Color(0xFF031424),
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier
+                        .weight(1f)
+                        .defaultMinSize(minHeight = 48.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Brush.horizontalGradient(listOf(HubPalette.PlayGreenDeep, HubPalette.PlayGreen)))
+                        .clickable(onClick = onOpenReport)
+                        .padding(horizontal = 8.dp, vertical = 8.dp)
+                        .testTag("hub_science_class_9_report_btn"),
+                ) {
+                    Text(
+                        text = "पूर्णता रिपोर्ट व टेस्ट",
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold, fontSize = 11.sp),
+                        color = Color.White,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ScienceClass8HomeCard(
+    onOpenScienceClass8: () -> Unit,
+    onOpenDailyChallenge: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Surface(
+        shape = RoundedCornerShape(20.dp),
+        color = HubPalette.MidnightSurface,
+        border = BorderStroke(
+            1.5.dp,
+            Brush.horizontalGradient(listOf(Color(0xFF38BDF8), Color(0xFFFB923C), Color(0xFF4ADE80))),
+        ),
+        shadowElevation = 8.dp,
+        modifier = modifier.testTag("hub_science_class_8_section"),
+    ) {
+        Column(
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .background(
+                    Brush.linearGradient(
+                        listOf(Color(0xFF0A1B38), Color(0xFF151942), Color(0xFF0D2832)),
+                    ),
+                )
+                .padding(14.dp),
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Column(
+                    verticalArrangement = Arrangement.spacedBy(4.dp),
+                    modifier = Modifier.weight(1.2f),
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(8.dp))
+                                .background(Color(0xFF00C853))
+                                .padding(horizontal = 7.dp, vertical = 2.dp),
+                        ) {
+                            Text(
+                                text = "NEW • NCERT कक्षा 8",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontSize = 9.sp,
+                                    fontWeight = FontWeight.ExtraBold,
+                                ),
+                                color = Color.White,
+                            )
+                        }
+                        Text(
+                            text = "सरल हिंदी",
+                            style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.5.sp, fontWeight = FontWeight.Bold),
+                            color = Color(0xFF38BDF8),
+                        )
+                    }
+                    Text(
+                        text = "Science – Class 8",
+                        style = MaterialTheme.typography.titleMedium.copy(
+                            fontWeight = FontWeight.ExtraBold,
+                            letterSpacing = 0.4.sp,
+                        ),
+                        color = HubPalette.Gold,
+                    )
+                    Text(
+                        text = "SCIENCE MASTER – CLASS 8 • सरल हिंदी में NCERT विज्ञान",
+                        style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
+                        color = HubPalette.TextPrimary,
+                        maxLines = 2,
+                    )
+                    Text(
+                        text = "1,440 प्रश्न • 24 अध्याय • 3 विषय (भौतिक, रसायन, जीव)",
+                        style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp),
+                        color = HubPalette.TextSecondary,
+                        maxLines = 2,
+                    )
+                }
+
+                Box(
+                    modifier = Modifier
+                        .size(width = 104.dp, height = 84.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .border(1.2.dp, Color(0xFF38BDF8).copy(alpha = 0.75f), RoundedCornerShape(14.dp))
+                        .clickable(onClick = onOpenScienceClass8),
+                ) {
+                    GameThumbnailArt(gameId = HubGameId.SCIENCE_CLASS_8, modifier = Modifier.fillMaxSize())
+                }
+            }
+
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier
+                        .weight(1f)
+                        .defaultMinSize(minHeight = 48.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Brush.horizontalGradient(listOf(Color(0xFF0284C7), Color(0xFF38BDF8))))
+                        .clickable(onClick = onOpenScienceClass8)
+                        .padding(horizontal = 8.dp, vertical = 8.dp)
+                        .testTag("hub_open_science_class_8_btn"),
+                ) {
+                    Text(
+                        text = "अध्याय व क्विज़ खोलें",
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold, fontSize = 11.sp),
+                        color = Color(0xFF031424),
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier
+                        .weight(1f)
+                        .defaultMinSize(minHeight = 48.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Brush.horizontalGradient(listOf(HubPalette.PlayGreenDeep, HubPalette.PlayGreen)))
+                        .clickable(onClick = onOpenDailyChallenge)
+                        .padding(horizontal = 8.dp, vertical = 8.dp)
+                        .testTag("hub_science_class_8_daily_btn"),
+                ) {
+                    Text(
+                        text = "दैनिक विज्ञान चुनौती",
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold, fontSize = 11.sp),
+                        color = Color.White,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun PeriodicTableMasterHomeCard(
+    onExplorePeriodicTable: () -> Unit,
+    onPlayChemistryQuiz: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Surface(
+        shape = RoundedCornerShape(20.dp),
+        color = HubPalette.MidnightSurface,
+        border = BorderStroke(
+            1.5.dp,
+            Brush.horizontalGradient(listOf(HubPalette.BorderCyan, HubPalette.BorderPurple, Color(0xFF39FF14))),
+        ),
+        shadowElevation = 8.dp,
+        modifier = modifier.testTag("hub_periodic_table_master_section"),
+    ) {
+        Column(
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .background(
+                    Brush.linearGradient(
+                        listOf(Color(0xFF0A193B), Color(0xFF131340), Color(0xFF0B223C)),
+                    ),
+                )
+                .padding(14.dp),
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Column(
+                    verticalArrangement = Arrangement.spacedBy(4.dp),
+                    modifier = Modifier.weight(1.2f),
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(8.dp))
+                                .background(Color(0xFF00C853))
+                                .padding(horizontal = 7.dp, vertical = 2.dp),
+                        ) {
+                            Text(
+                                text = "NEW • 118 ELEMENTS",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontSize = 9.sp,
+                                    fontWeight = FontWeight.ExtraBold,
+                                ),
+                                color = Color.White,
+                            )
+                        }
+                        Text(
+                            text = "EN + हिंदी",
+                            style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.5.sp, fontWeight = FontWeight.Bold),
+                            color = HubPalette.BorderCyan,
+                        )
+                    }
+                    Text(
+                        text = "PERIODIC TABLE MASTER",
+                        style = MaterialTheme.typography.titleMedium.copy(
+                            fontWeight = FontWeight.ExtraBold,
+                            letterSpacing = 0.5.sp,
+                        ),
+                        color = HubPalette.Gold,
+                    )
+                    Text(
+                        text = "Learn All 118 Elements",
+                        style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
+                        color = HubPalette.TextPrimary,
+                    )
+                    Text(
+                        text = "3D Bohr Atom • Hindi Meanings • SSC Facts • Compare • 15s Quiz",
+                        style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp),
+                        color = HubPalette.TextSecondary,
+                        maxLines = 2,
+                    )
+                }
+
+                Box(
+                    modifier = Modifier
+                        .size(width = 104.dp, height = 84.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .border(1.2.dp, HubPalette.BorderCyan.copy(alpha = 0.7f), RoundedCornerShape(14.dp))
+                        .clickable(onClick = onExplorePeriodicTable),
+                ) {
+                    GameThumbnailArt(gameId = HubGameId.PERIODIC_TABLE_MASTER, modifier = Modifier.fillMaxSize())
+                }
+            }
+
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier
+                        .weight(1f)
+                        .defaultMinSize(minHeight = 44.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Brush.horizontalGradient(listOf(Color(0xFF00A8E8), Color(0xFF28D7FF))))
+                        .clickable(onClick = onExplorePeriodicTable)
+                        .padding(horizontal = 8.dp, vertical = 8.dp)
+                        .testTag("hub_explore_periodic_table_btn"),
+                ) {
+                    Text(
+                        text = "Explore Periodic Table",
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold, fontSize = 11.sp),
+                        color = Color(0xFF031424),
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier = Modifier
+                        .weight(1f)
+                        .defaultMinSize(minHeight = 44.dp)
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Brush.horizontalGradient(listOf(HubPalette.PlayGreenDeep, HubPalette.PlayGreen)))
+                        .clickable(onClick = onPlayChemistryQuiz)
+                        .padding(horizontal = 8.dp, vertical = 8.dp)
+                        .testTag("hub_play_chemistry_quiz_btn"),
+                ) {
+                    Text(
+                        text = "Play Chemistry Quiz",
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold, fontSize = 11.sp),
+                        color = Color.White,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+            }
         }
     }
 }
